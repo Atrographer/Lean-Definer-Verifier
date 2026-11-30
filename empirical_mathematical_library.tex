@@ -1,0 +1,3339 @@
+Empirical Mathematical Symbol Library  
+Ordered numerically-alphabetically through infinity  
+(Preload bootstrap – first segment)
+
+orderKey: 00001  
+id: emp.0  
+symbol: 0  
+notations: ["0", "zero"]  
+keywords: ["zero", "additive identity", "null"]  
+signature: 0-ary constant  
+keyPatterns: ["0"]  
+keyEquations: ["0 + x = x", "x + 0 = x", "0 · x = 0"]  
+notes: Additive identity in standard arithmetic and algebraic structures.
+
+orderKey: 00002  
+id: emp.1  
+symbol: 1  
+notations: ["1", "one"]  
+keywords: ["one", "multiplicative identity", "unit"]  
+signature: 0-ary constant  
+keyPatterns: ["1"]  
+keyEquations: ["1 · x = x", "x · 1 = x"]  
+notes: Multiplicative identity.
+
+orderKey: 00003  
+id: emp.2  
+symbol: 2  
+notations: ["2", "two"]  
+keywords: ["two"]  
+signature: 0-ary constant  
+keyPatterns: ["2"]  
+keyEquations: ["2 = 1 + 1"]  
+notes: Successor of 1.
+
+orderKey: 00004  
+id: emp.3  
+symbol: 3  
+notations: ["3", "three"]  
+keywords: ["three"]  
+signature: 0-ary constant  
+keyPatterns: ["3"]  
+keyEquations: ["3 = 2 + 1"]  
+notes: Successor of 2.
+
+(continues identically for 4, 5, 6, … with orderKeys 00005, 00006, …)
+
+orderKey: 00010  
+id: emp.infty  
+symbol: ∞  
+notations: ["∞", "infinity", "infty"]  
+keywords: ["infinity", "unbounded", "point at infinity"]  
+signature: 0-ary constant / extended value  
+keyPatterns: ["∞"]  
+keyEquations: ["x , ≥, ∈, ∉, ⊂, ⊆, …), set operations, function application, composition, inverse, and onward.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output (numerically-alphabetically through infinity)
+
+orderKey: 00400  
+id: emp.eq  
+symbol: =  
+notations: ["=", "eq", "equals"]  
+keywords: ["equality", "equal", "equals"]  
+signature: 2-ary infix  
+keyPatterns: ["x = y"]  
+keyEquations: ["x = x", "x = y → y = x", "x = y ∧ y = z → x = z"]  
+notes: Equality relation.
+
+orderKey: 00401  
+id: emp.neq  
+symbol: ≠  
+notations: ["≠", "neq", "not equal"]  
+keywords: ["inequality", "not equal", "different"]  
+signature: 2-ary infix  
+keyPatterns: ["x ≠ y"]  
+keyEquations: ["x ≠ y ↔ ¬(x = y)"]  
+notes: Negation of equality.
+
+orderKey: 00402  
+id: emp.lt  
+symbol:   
+notations: [">", "gt", "greater than"]  
+keywords: ["greater than", "larger than"]  
+signature: 2-ary infix  
+keyPatterns: ["x > y"]  
+keyEquations: ["x > y ↔ y  y ∨ x = y"]  
+notes: Greater-than-or-equal relation.
+
+orderKey: 00500  
+id: emp.in  
+symbol: ∈  
+notations: ["∈", "in", "element of"]  
+keywords: ["membership", "element of", "in"]  
+signature: 2-ary infix  
+keyPatterns: ["x ∈ A"]  
+keyEquations: ["x ∈ A ∨ x ∉ A"]  
+notes: Set membership.
+
+orderKey: 00501  
+id: emp.notin  
+symbol: ∉  
+notations: ["∉", "notin", "not in"]  
+keywords: ["not element of", "not in"]  
+signature: 2-ary infix  
+keyPatterns: ["x ∉ A"]  
+keyEquations: ["x ∉ A ↔ ¬(x ∈ A)"]  
+notes: Negation of membership.
+
+orderKey: 00502  
+id: emp.subset  
+symbol: ⊂  
+notations: ["⊂", "subset", "proper subset"]  
+keywords: ["proper subset", "strict subset"]  
+signature: 2-ary infix  
+keyPatterns: ["A ⊂ B"]  
+keyEquations: ["A ⊂ B → A ⊆ B", "A ⊂ B → ∃x (x ∈ B ∧ x ∉ A)"]  
+notes: Proper subset relation.
+
+orderKey: 00503  
+id: emp.subseteq  
+symbol: ⊆  
+notations: ["⊆", "subseteq", "subset or equal"]  
+keywords: ["subset", "contained in", "included in"]  
+signature: 2-ary infix  
+keyPatterns: ["A ⊆ B"]  
+keyEquations: ["A ⊆ B ↔ ∀x (x ∈ A → x ∈ B)"]  
+notes: Subset relation (including equality).
+
+orderKey: 00504  
+id: emp.superset  
+symbol: ⊃  
+notations: ["⊃", "superset"]  
+keywords: ["superset", "proper superset"]  
+signature: 2-ary infix  
+keyPatterns: ["A ⊃ B"]  
+keyEquations: ["A ⊃ B ↔ B ⊂ A"]  
+notes: Proper superset.
+
+orderKey: 00505  
+id: emp.supseteq  
+symbol: ⊇  
+notations: ["⊇", "supseteq"]  
+keywords: ["superset or equal", "contains"]  
+signature: 2-ary infix  
+keyPatterns: ["A ⊇ B"]  
+keyEquations: ["A ⊇ B ↔ B ⊆ A"]  
+notes: Superset relation.
+
+orderKey: 00510  
+id: emp.union  
+symbol: ∪  
+notations: ["∪", "union"]  
+keywords: ["union", "set union"]  
+signature: 2-ary infix  
+keyPatterns: ["A ∪ B"]  
+keyEquations: ["x ∈ A ∪ B ↔ x ∈ A ∨ x ∈ B"]  
+notes: Set union.
+
+orderKey: 00511  
+id: emp.inter  
+symbol: ∩  
+notations: ["∩", "intersection"]  
+keywords: ["intersection", "set intersection"]  
+signature: 2-ary infix  
+keyPatterns: ["A ∩ B"]  
+keyEquations: ["x ∈ A ∩ B ↔ x ∈ A ∧ x ∈ B"]  
+notes: Set intersection.
+
+orderKey: 00512  
+id: emp.setdiff  
+symbol: \  
+notations: ["\\", "∖", "setminus", "set difference"]  
+keywords: ["set difference", "relative complement"]  
+signature: 2-ary infix  
+keyPatterns: ["A \\ B", "A ∖ B"]  
+keyEquations: ["x ∈ A \\ B ↔ x ∈ A ∧ x ∉ B"]  
+notes: Set difference.
+
+orderKey: 00513  
+id: emp.emptyset  
+symbol: ∅  
+notations: ["∅", "emptyset", "empty set", "{}"]  
+keywords: ["empty set", "null set"]  
+signature: 0-ary constant  
+keyPatterns: ["∅"]  
+keyEquations: ["∀x (x ∉ ∅)", "A ∪ ∅ = A", "A ∩ ∅ = ∅"]  
+notes: The empty set.
+
+orderKey: 00520  
+id: emp.powerset  
+symbol: 𝒫  
+notations: ["𝒫", "P", "powerset", "power set"]  
+keywords: ["power set", "set of all subsets"]  
+signature: 1-ary  
+keyPatterns: ["𝒫(A)", "P(A)"]  
+keyEquations: ["B ∈ 𝒫(A) ↔ B ⊆ A"]  
+notes: Power set of a set.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output
+
+orderKey: 00600  
+id: emp.mapsto  
+symbol: ↦  
+notations: ["↦", "mapsto"]  
+keywords: ["maps to", "function definition", "mapsto"]  
+signature: 2-ary  
+keyPatterns: ["x ↦ e"]  
+keyEquations: []  
+notes: Used in function definitions (x maps to expression e).
+
+orderKey: 00601  
+id: emp.fun  
+symbol: →  
+notations: ["→", "->", "fun", "function type"]  
+keywords: ["function", "map", "mapping", "arrow"]  
+signature: 2-ary infix (type)  
+keyPatterns: ["A → B"]  
+keyEquations: []  
+notes: Function type (domain to codomain). Note: overloaded with implication in logic.
+
+orderKey: 00602  
+id: emp.comp  
+symbol: ∘  
+notations: ["∘", "circ", "compose", "composition"]  
+keywords: ["composition", "compose", "function composition"]  
+signature: 2-ary infix  
+keyPatterns: ["f ∘ g", "(f ∘ g)(x)"]  
+keyEquations: ["(f ∘ g)(x) = f(g(x))", "(f ∘ g) ∘ h = f ∘ (g ∘ h)"]  
+notes: Function composition.
+
+orderKey: 00603  
+id: emp.inv  
+symbol: ⁻¹  
+notations: ["⁻¹", "^{-1}", "inverse"]  
+keywords: ["inverse", "reciprocal", "inverse function"]  
+signature: 1-ary postfix  
+keyPatterns: ["f⁻¹", "f^{-1}"]  
+keyEquations: ["f⁻¹ ∘ f = id", "f ∘ f⁻¹ = id"]  
+notes: Inverse function / inverse element.
+
+orderKey: 00604  
+id: emp.id  
+symbol: id  
+notations: ["id", "1", "identity"]  
+keywords: ["identity function", "identity map", "id"]  
+signature: 0-ary / 1-ary  
+keyPatterns: ["id", "id_A"]  
+keyEquations: ["id(x) = x", "f ∘ id = f", "id ∘ f = f"]  
+notes: Identity function.
+
+orderKey: 00605  
+id: emp.domain  
+symbol: dom  
+notations: ["dom", "domain"]  
+keywords: ["domain", "source"]  
+signature: 1-ary  
+keyPatterns: ["dom(f)"]  
+keyEquations: []  
+notes: Domain of a function.
+
+orderKey: 00606  
+id: emp.codomain  
+symbol: cod  
+notations: ["cod", "codomain", "range"]  
+keywords: ["codomain", "target", "range"]  
+signature: 1-ary  
+keyPatterns: ["cod(f)"]  
+keyEquations: []  
+notes: Codomain of a function.
+
+orderKey: 00607  
+id: emp.image  
+symbol: im  
+notations: ["im", "image", "ran"]  
+keywords: ["image", "range of function"]  
+signature: 1-ary  
+keyPatterns: ["im(f)", "f[A]"]  
+keyEquations: ["y ∈ im(f) ↔ ∃x (f(x) = y)"]  
+notes: Image of a function.
+
+orderKey: 00610  
+id: emp.times  
+symbol: ×  
+notations: ["×", "times", "product"]  
+keywords: ["cartesian product", "product", "times"]  
+signature: 2-ary infix  
+keyPatterns: ["A × B"]  
+keyEquations: ["(a, b) ∈ A × B ↔ a ∈ A ∧ b ∈ B"]  
+notes: Cartesian product.
+
+orderKey: 00611  
+id: emp.pair  
+symbol: ( , )  
+notations: ["(x, y)", "pair"]  
+keywords: ["ordered pair", "pair", "tuple"]  
+signature: 2-ary  
+keyPatterns: ["(x, y)"]  
+keyEquations: ["(x, y) = (x', y') ↔ x = x' ∧ y = y'"]  
+notes: Ordered pair.
+
+orderKey: 00620  
+id: emp.injective  
+symbol: injective  
+notations: ["injective", "1-1", "one-to-one"]  
+keywords: ["injective", "one-to-one", "injection"]  
+signature: property of function  
+keyPatterns: ["injective f"]  
+keyEquations: ["f(x) = f(y) → x = y"]  
+notes: Injective function.
+
+orderKey: 00621  
+id: emp.surjective  
+symbol: surjective  
+notations: ["surjective", "onto"]  
+keywords: ["surjective", "onto", "surjection"]  
+signature: property of function  
+keyPatterns: ["surjective f"]  
+keyEquations: ["∀y ∃x (f(x) = y)"]  
+notes: Surjective function.
+
+orderKey: 00622  
+id: emp.bijective  
+symbol: bijective  
+notations: ["bijective", "1-1 correspondence"]  
+keywords: ["bijective", "bijection", "one-to-one correspondence"]  
+signature: property of function  
+keyPatterns: ["bijective f"]  
+keyEquations: ["injective f ∧ surjective f"]  
+notes: Bijective function.
+
+orderKey: 00630  
+id: emp.equiv  
+symbol: ≃  
+notations: ["≃", "≅", "equiv", "isomorphic"]  
+keywords: ["equivalent", "isomorphic", "bijection", "equiv"]  
+signature: 2-ary infix  
+keyPatterns: ["A ≃ B"]  
+keyEquations: ["A ≃ B ↔ ∃f (bijective f ∧ f : A → B)"]  
+notes: Equivalence / isomorphism of structures (often via bijection).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output
+
+orderKey: 00700  
+id: emp.true  
+symbol: ⊤  
+notations: ["⊤", "true", "top"]  
+keywords: ["true", "top", "tautology"]  
+signature: 0-ary constant  
+keyPatterns: ["⊤"]  
+keyEquations: ["⊤ ∧ φ ↔ φ", "⊤ ∨ φ ↔ ⊤"]  
+notes: Logical truth / top element.
+
+orderKey: 00701  
+id: emp.false  
+symbol: ⊥  
+notations: ["⊥", "false", "bottom"]  
+keywords: ["false", "bottom", "contradiction"]  
+signature: 0-ary constant  
+keyPatterns: ["⊥"]  
+keyEquations: ["⊥ ∧ φ ↔ ⊥", "⊥ ∨ φ ↔ φ", "¬⊤ ↔ ⊥"]  
+notes: Logical falsity / bottom element.
+
+orderKey: 00800  
+id: emp.nat  
+symbol: ℕ  
+notations: ["ℕ", "N", "nat", "naturals"]  
+keywords: ["natural numbers", "naturals", "non-negative integers"]  
+signature: 0-ary constant (set)  
+keyPatterns: ["ℕ"]  
+keyEquations: ["0 ∈ ℕ", "x ∈ ℕ → x+1 ∈ ℕ"]  
+notes: Set of natural numbers.
+
+orderKey: 00801  
+id: emp.int  
+symbol: ℤ  
+notations: ["ℤ", "Z", "int", "integers"]  
+keywords: ["integers", "whole numbers"]  
+signature: 0-ary constant (set)  
+keyPatterns: ["ℤ"]  
+keyEquations: ["ℕ ⊆ ℤ", "x ∈ ℤ → −x ∈ ℤ"]  
+notes: Set of integers.
+
+orderKey: 00802  
+id: emp.rat  
+symbol: ℚ  
+notations: ["ℚ", "Q", "rat", "rationals"]  
+keywords: ["rational numbers", "rationals"]  
+signature: 0-ary constant (set)  
+keyPatterns: ["ℚ"]  
+keyEquations: ["ℤ ⊆ ℚ"]  
+notes: Set of rational numbers.
+
+orderKey: 00803  
+id: emp.real  
+symbol: ℝ  
+notations: ["ℝ", "R", "real", "reals"]  
+keywords: ["real numbers", "reals"]  
+signature: 0-ary constant (set)  
+keyPatterns: ["ℝ"]  
+keyEquations: ["ℚ ⊆ ℝ"]  
+notes: Set of real numbers.
+
+orderKey: 00804  
+id: emp.complex  
+symbol: ℂ  
+notations: ["ℂ", "C", "complex"]  
+keywords: ["complex numbers"]  
+signature: 0-ary constant (set)  
+keyPatterns: ["ℂ"]  
+keyEquations: ["ℝ ⊆ ℂ"]  
+notes: Set of complex numbers.
+
+orderKey: 00810  
+id: emp.pi  
+symbol: π  
+notations: ["π", "pi"]  
+keywords: ["pi", "circle constant"]  
+signature: 0-ary constant  
+keyPatterns: ["π"]  
+keyEquations: []  
+notes: Circle constant (approximately 3.14159…).
+
+orderKey: 00811  
+id: emp.e  
+symbol: e  
+notations: ["e"]  
+keywords: ["e", "euler number", "base of natural logarithm"]  
+signature: 0-ary constant  
+keyPatterns: ["e"]  
+keyEquations: []  
+notes: Base of the natural logarithm.
+
+orderKey: 00900  
+id: emp.sum  
+symbol: ∑  
+notations: ["∑", "sum", "sigma"]  
+keywords: ["summation", "sum", "sigma"]  
+signature: binder / indexed  
+keyPatterns: ["∑_{i∈I} a_i", "∑ a_i"]  
+keyEquations: []  
+notes: Summation symbol.
+
+orderKey: 00901  
+id: emp.prod  
+symbol: ∏  
+notations: ["∏", "prod", "product"]  
+keywords: ["product", "pi product"]  
+signature: binder / indexed  
+keyPatterns: ["∏_{i∈I} a_i"]  
+keyEquations: []  
+notes: Product symbol.
+
+orderKey: 00902  
+id: emp.integral  
+symbol: ∫  
+notations: ["∫", "integral"]  
+keywords: ["integral", "integration"]  
+signature: binder  
+keyPatterns: ["∫ f", "∫_a^b f(x) dx"]  
+keyEquations: []  
+notes: Integral symbol.
+
+orderKey: 00903  
+id: emp.partial  
+symbol: ∂  
+notations: ["∂", "partial"]  
+keywords: ["partial derivative", "partial"]  
+signature: operator  
+keyPatterns: ["∂f/∂x"]  
+keyEquations: []  
+notes: Partial derivative symbol.
+
+orderKey: 00904  
+id: emp.nabla  
+symbol: ∇  
+notations: ["∇", "nabla", "del"]  
+keywords: ["nabla", "gradient", "del operator"]  
+signature: operator  
+keyPatterns: ["∇f", "∇ · F", "∇ × F"]  
+keyEquations: []  
+notes: Vector differential operator.
+
+orderKey: 00910  
+id: emp.limit  
+symbol: lim  
+notations: ["lim", "limit"]  
+keywords: ["limit"]  
+signature: binder  
+keyPatterns: ["lim_{x→a} f(x)"]  
+keyEquations: []  
+notes: Limit symbol.
+
+orderKey: 00920  
+id: emp.inf  
+symbol: ∞  
+notations: ["∞", "infinity"]  
+keywords: ["infinity", "unbounded"]  
+signature: 0-ary / extended  
+keyPatterns: ["∞"]  
+keyEquations: []  
+notes: Infinity (already appeared earlier; re-listed for analysis context if needed).  
+
+(Note: earlier entry for ∞ exists under 00010; this is a contextual cross-reference only.)
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output
+
+orderKey: 01100  
+id: emp.prob  
+symbol: ℙ  
+notations: ["ℙ", "P", "Pr", "prob"]  
+keywords: ["probability", "probability measure"]  
+signature: 1-ary  
+keyPatterns: ["ℙ(A)", "P(A)"]  
+keyEquations: ["0 ≤ ℙ(A) ≤ 1", "ℙ(∅) = 0", "ℙ(Ω) = 1"]  
+notes: Probability of an event.
+
+orderKey: 01101  
+id: emp.expect  
+symbol: 𝔼  
+notations: ["𝔼", "E", "expect", "expectation"]  
+keywords: ["expectation", "expected value", "mean"]  
+signature: 1-ary  
+keyPatterns: ["𝔼[X]", "E[X]"]  
+keyEquations: ["𝔼[aX + b] = a𝔼[X] + b"]  
+notes: Expected value of a random variable.
+
+orderKey: 01102  
+id: emp.var  
+symbol: Var  
+notations: ["Var", "var", "variance"]  
+keywords: ["variance"]  
+signature: 1-ary  
+keyPatterns: ["Var(X)"]  
+keyEquations: ["Var(X) = 𝔼[X²] - (𝔼[X])²"]  
+notes: Variance of a random variable.
+
+orderKey: 01103  
+id: emp.dist  
+symbol: ∼  
+notations: ["∼", "~", "distributed as"]  
+keywords: ["distributed as", "follows the distribution", "law"]  
+signature: 2-ary infix  
+keyPatterns: ["X ∼ μ", "X ~ N(0,1)"]  
+keyEquations: []  
+notes: Random variable follows a given distribution.
+
+orderKey: 01104  
+id: emp.indep  
+symbol: ⊥  
+notations: ["⊥", "indep", "independent"]  
+keywords: ["independent", "statistical independence"]  
+signature: 2-ary infix  
+keyPatterns: ["X ⊥ Y", "A ⊥ B"]  
+keyEquations: ["X ⊥ Y ↔ ℙ(X∈A, Y∈B) = ℙ(X∈A)ℙ(Y∈B)"]  
+notes: Independence of random variables or events (context distinguishes from logical bottom).
+
+orderKey: 01105  
+id: emp.cond  
+symbol: |  
+notations: ["|", "cond", "given"]  
+keywords: ["conditional", "given", "conditioned on"]  
+signature: 2-ary  
+keyPatterns: ["ℙ(A|B)", "𝔼[X|Y]"]  
+keyEquations: ["ℙ(A|B) = ℙ(A∩B)/ℙ(B)  (when ℙ(B)>0)"]  
+notes: Conditional probability or expectation.
+
+orderKey: 01110  
+id: emp.measure  
+symbol: μ  
+notations: ["μ", "measure"]  
+keywords: ["measure", "set function"]  
+signature: 1-ary  
+keyPatterns: ["μ(A)"]  
+keyEquations: ["μ(∅) = 0", "A ⊆ B → μ(A) ≤ μ(B) (for positive measures)"]  
+notes: Measure on a σ-algebra.
+
+orderKey: 01111  
+id: emp.sigmaalg  
+symbol: σ  
+notations: ["σ-algebra", "sigma-algebra", "σ"]  
+keywords: ["sigma-algebra", "sigma field"]  
+signature: collection of sets  
+keyPatterns: ["σ(𝒜)"]  
+keyEquations: []  
+notes: σ-algebra generated by a collection of sets.
+
+orderKey: 01112  
+id: emp.almosteverywhere  
+symbol: a.e.  
+notations: ["a.e.", "almost everywhere", "a.s."]  
+keywords: ["almost everywhere", "almost surely"]  
+signature: qualifier  
+keyPatterns: ["f = g a.e."]  
+keyEquations: []  
+notes: Property holds except on a set of measure zero.
+
+orderKey: 01120  
+id: emp.normal  
+symbol: N  
+notations: ["N", "Normal", "Gaussian"]  
+keywords: ["normal distribution", "Gaussian"]  
+signature: distribution  
+keyPatterns: ["N(μ, σ²)"]  
+keyEquations: []  
+notes: Normal / Gaussian distribution.
+
+orderKey: 01121  
+id: emp.bernoulli  
+symbol: Bern  
+notations: ["Bern", "Bernoulli"]  
+keywords: ["Bernoulli distribution"]  
+signature: distribution  
+keyPatterns: ["Bern(p)"]  
+keyEquations: []  
+notes: Bernoulli distribution.
+
+orderKey: 01122  
+id: emp.uniform  
+symbol: Unif  
+notations: ["Unif", "Uniform"]  
+keywords: ["uniform distribution"]  
+signature: distribution  
+keyPatterns: ["Unif(a,b)"]  
+keyEquations: []  
+notes: Uniform distribution.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output
+
+orderKey: 01200  
+id: emp.leqorder  
+symbol: ≤  
+notations: ["≤", "leq", "partial order"]  
+keywords: ["partial order", "less than or equal", "order relation"]  
+signature: 2-ary infix  
+keyPatterns: ["x ≤ y"]  
+keyEquations: ["x ≤ x", "x ≤ y ∧ y ≤ x → x = y", "x ≤ y ∧ y ≤ z → x ≤ z"]  
+notes: Partial order relation (reinforces earlier ≤ entry in order-theoretic context).
+
+orderKey: 01201  
+id: emp.strictorder  
+symbol: <  
+notations: ["<", "strict order"]  
+keywords: ["strict order", "strict partial order"]  
+signature: 2-ary infix  
+keyPatterns: ["x < y"]  
+keyEquations: ["x < y ↔ x ≤ y ∧ x ≠ y"]  
+notes: Strict order induced by a partial order.
+
+orderKey: 01202  
+id: emp.sup  
+symbol: ⊔  
+notations: ["⊔", "sup", "join", "least upper bound"]  
+keywords: ["supremum", "join", "least upper bound", "lub"]  
+signature: 2-ary / set-ary  
+keyPatterns: ["x ⊔ y", "⊔ S"]  
+keyEquations: ["x ≤ x ⊔ y", "y ≤ x ⊔ y", "x ≤ z ∧ y ≤ z → x ⊔ y ≤ z"]  
+notes: Join / supremum in a lattice or poset.
+
+orderKey: 01203  
+id: emp.inf  
+symbol: ⊓  
+notations: ["⊓", "inf", "meet", "greatest lower bound"]  
+keywords: ["infimum", "meet", "greatest lower bound", "glb"]  
+signature: 2-ary / set-ary  
+keyPatterns: ["x ⊓ y", "⊓ S"]  
+keyEquations: ["x ⊓ y ≤ x", "x ⊓ y ≤ y", "z ≤ x ∧ z ≤ y → z ≤ x ⊓ y"]  
+notes: Meet / infimum in a lattice or poset.
+
+orderKey: 01204  
+id: emp.top  
+symbol: ⊤  
+notations: ["⊤", "top", "maximum"]  
+keywords: ["top element", "maximum", "greatest element"]  
+signature: 0-ary  
+keyPatterns: ["⊤"]  
+keyEquations: ["x ≤ ⊤"]  
+notes: Top element of a poset or lattice (context distinguishes from logical true).
+
+orderKey: 01205  
+id: emp.bottom  
+symbol: ⊥  
+notations: ["⊥", "bottom", "minimum"]  
+keywords: ["bottom element", "minimum", "least element"]  
+signature: 0-ary  
+keyPatterns: ["⊥"]  
+keyEquations: ["⊥ ≤ x"]  
+notes: Bottom element of a poset or lattice (context distinguishes from logical false / independence).
+
+orderKey: 01210  
+id: emp.lattice  
+symbol: lattice  
+notations: ["lattice"]  
+keywords: ["lattice", "lattice order"]  
+signature: structure  
+keyPatterns: ["lattice L"]  
+keyEquations: ["every two elements have a join and a meet"]  
+notes: Algebraic structure with compatible join and meet.
+
+orderKey: 01211  
+id: emp.complete  
+symbol: complete  
+notations: ["complete lattice", "complete"]  
+keywords: ["complete lattice"]  
+signature: property  
+keyPatterns: ["complete lattice"]  
+keyEquations: ["every subset has a supremum and an infimum"]  
+notes: Complete lattice.
+
+orderKey: 01220  
+id: emp.monotone  
+symbol: monotone  
+notations: ["monotone", "order-preserving", "isotone"]  
+keywords: ["monotone", "order-preserving", "isotone"]  
+signature: property of function  
+keyPatterns: ["monotone f"]  
+keyEquations: ["x ≤ y → f(x) ≤ f(y)"]  
+notes: Order-preserving map.
+
+orderKey: 01221  
+id: emp.antitone  
+symbol: antitone  
+notations: ["antitone", "order-reversing"]  
+keywords: ["antitone", "order-reversing"]  
+signature: property of function  
+keyPatterns: ["antitone f"]  
+keyEquations: ["x ≤ y → f(y) ≤ f(x)"]  
+notes: Order-reversing map.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output
+
+orderKey: 01300  
+id: emp.group  
+symbol: group  
+notations: ["group", "Grp"]  
+keywords: ["group", "group structure"]  
+signature: structure  
+keyPatterns: ["group G"]  
+keyEquations: ["associativity", "identity element", "inverses"]  
+notes: Set equipped with an associative binary operation, identity, and inverses.
+
+orderKey: 01301  
+id: emp.abelian  
+symbol: abelian  
+notations: ["abelian", "commutative group"]  
+keywords: ["abelian group", "commutative group"]  
+signature: property  
+keyPatterns: ["abelian G"]  
+keyEquations: ["x · y = y · x"]  
+notes: Group whose operation is commutative.
+
+orderKey: 01302  
+id: emp.ring  
+symbol: ring  
+notations: ["ring"]  
+keywords: ["ring", "ring structure"]  
+signature: structure  
+keyPatterns: ["ring R"]  
+keyEquations: ["additive abelian group", "multiplicative monoid", "distributivity"]  
+notes: Set with two operations satisfying ring axioms.
+
+orderKey: 01303  
+id: emp.field  
+symbol: field  
+notations: ["field"]  
+keywords: ["field", "field structure"]  
+signature: structure  
+keyPatterns: ["field F"]  
+keyEquations: ["commutative ring with inverses for non-zero elements"]  
+notes: Commutative ring in which every non-zero element has a multiplicative inverse.
+
+orderKey: 01304  
+id: emp.unit  
+symbol: unit  
+notations: ["unit", "invertible"]  
+keywords: ["unit", "invertible element"]  
+signature: property  
+keyPatterns: ["unit u"]  
+keyEquations: ["∃v (u · v = 1 ∧ v · u = 1)"]  
+notes: Invertible element in a ring or monoid.
+
+orderKey: 01305  
+id: emp.zero_div  
+symbol: zero divisor  
+notations: ["zero divisor"]  
+keywords: ["zero divisor"]  
+signature: property  
+keyPatterns: ["zero divisor"]  
+keyEquations: ["a ≠ 0 ∧ b ≠ 0 ∧ a · b = 0"]  
+notes: Non-zero element that multiplies with another non-zero element to give zero.
+
+orderKey: 01310  
+id: emp.hom  
+symbol: Hom  
+notations: ["Hom", "homomorphism"]  
+keywords: ["homomorphism", "algebra homomorphism", "group homomorphism"]  
+signature: 2-ary  
+keyPatterns: ["Hom(G, H)", "φ : G → H"]  
+keyEquations: ["φ(x · y) = φ(x) · φ(y)", "φ(1) = 1"]  
+notes: Structure-preserving map (context-dependent on the algebraic structure).
+
+orderKey: 01311  
+id: emp.kernel  
+symbol: ker  
+notations: ["ker", "kernel"]  
+keywords: ["kernel"]  
+signature: 1-ary  
+keyPatterns: ["ker φ"]  
+keyEquations: ["ker φ = {x | φ(x) = 0}"]  
+notes: Kernel of a homomorphism.
+
+orderKey: 01312  
+id: emp.imagealg  
+symbol: im  
+notations: ["im", "image"]  
+keywords: ["image of homomorphism"]  
+signature: 1-ary  
+keyPatterns: ["im φ"]  
+keyEquations: ["im φ = {φ(x) | x ∈ G}"]  
+notes: Image of a homomorphism (reinforces earlier image entry).
+
+orderKey: 01313  
+id: emp.isoalg  
+symbol: ≅  
+notations: ["≅", "isomorphic"]  
+keywords: ["isomorphic", "algebra isomorphism"]  
+signature: 2-ary infix  
+keyPatterns: ["G ≅ H"]  
+keyEquations: ["∃φ (φ is bijective homomorphism)"]  
+notes: Isomorphism of algebraic structures.
+
+orderKey: 01320  
+id: emp.char  
+symbol: char  
+notations: ["char", "characteristic"]  
+keywords: ["characteristic"]  
+signature: 1-ary  
+keyPatterns: ["char R"]  
+keyEquations: []  
+notes: Characteristic of a ring (smallest positive integer n such that n·1 = 0, or 0).
+
+orderKey: 01321  
+id: emp.primeideal  
+symbol: prime ideal  
+notations: ["prime ideal"]  
+keywords: ["prime ideal"]  
+signature: property of ideal  
+keyPatterns: ["prime ideal 𝔭"]  
+keyEquations: ["ab ∈ 𝔭 → a ∈ 𝔭 ∨ b ∈ 𝔭"]  
+notes: Prime ideal in a ring.
+
+orderKey: 01322  
+id: emp.maxideal  
+symbol: maximal ideal  
+notations: ["maximal ideal"]  
+keywords: ["maximal ideal"]  
+signature: property of ideal  
+keyPatterns: ["maximal ideal 𝔪"]  
+keyEquations: []  
+notes: Maximal ideal in a ring.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Named constants, operators & equations associated with Weyl, Einstein, Lorentz, Maxwell–Boltzmann, Planck)
+
+orderKey: 01400  
+id: emp.planck  
+symbol: h  
+notations: ["h", "Planck constant"]  
+keywords: ["Planck constant", "Planck’s constant"]  
+signature: 0-ary constant  
+keyPatterns: ["h"]  
+keyEquations: []  
+notes: Planck’s constant.
+
+orderKey: 01401  
+id: emp.hbar  
+symbol: ℏ  
+notations: ["ℏ", "hbar", "h-bar", "reduced Planck constant"]  
+keywords: ["reduced Planck constant", "Dirac constant", "hbar"]  
+signature: 0-ary constant  
+keyPatterns: ["ℏ"]  
+keyEquations: ["ℏ = h / 2π"]  
+notes: Reduced Planck constant.
+
+orderKey: 01402  
+id: emp.planck_energy  
+symbol: E  
+notations: ["E = hν", "Planck relation"]  
+keywords: ["Planck relation", "energy frequency"]  
+signature: equation  
+keyPatterns: ["E = hν", "E = ℏω"]  
+keyEquations: ["E = hν"]  
+notes: Planck–Einstein relation between energy and frequency.
+
+orderKey: 01410  
+id: emp.einstein_sum  
+symbol: Einstein summation  
+notations: ["Einstein summation", "summation convention"]  
+keywords: ["Einstein summation convention", "repeated index summation"]  
+signature: notation convention  
+keyPatterns: ["aᵢbⁱ", "A^{μν}B_{νλ}"]  
+keyEquations: []  
+notes: Implicit summation over repeated indices.
+
+orderKey: 01411  
+id: emp.einstein_tensor  
+symbol: G  
+notations: ["G_{μν}", "Einstein tensor"]  
+keywords: ["Einstein tensor"]  
+signature: (0,2)-tensor  
+keyPatterns: ["G_{μν}"]  
+keyEquations: ["G_{μν} = R_{μν} - ½g_{μν}R"]  
+notes: Einstein tensor used in the field equations.
+
+orderKey: 01412  
+id: emp.einstein_eq  
+symbol: Einstein field equations  
+notations: ["Einstein equations", "EFE"]  
+keywords: ["Einstein field equations"]  
+signature: equation  
+keyPatterns: ["G_{μν} + Λg_{μν} = κT_{μν}"]  
+keyEquations: ["G_{μν} + Λg_{μν} = 8πG/c⁴ T_{μν}"]  
+notes: Einstein field equations of general relativity.
+
+orderKey: 01420  
+id: emp.lorentz  
+symbol: Lorentz transformation  
+notations: ["Lorentz transformation", "Λ"]  
+keywords: ["Lorentz transformation", "Lorentz boost"]  
+signature: linear transformation  
+keyPatterns: ["x' = Λx", "Λ^{μ}_{ν}"]  
+keyEquations: ["η{μν}Λ^{μ}{α}Λ^{ν}{β} = η{αβ}"]  
+notes: Transformations preserving the Minkowski metric.
+
+orderKey: 01421  
+id: emp.lorentz_group  
+symbol: O(1,3)  
+notations: ["Lorentz group", "O(1,3)", "SO⁺(1,3)"]  
+keywords: ["Lorentz group"]  
+signature: group  
+keyPatterns: ["O(1,3)"]  
+keyEquations: []  
+notes: Group of Lorentz transformations.
+
+orderKey: 01422  
+id: emp.lorentz_force  
+symbol: F  
+notations: ["Lorentz force"]  
+keywords: ["Lorentz force"]  
+signature: equation  
+keyPatterns: ["F = q(E + v × B)"]  
+keyEquations: ["F = q(E + v × B)"]  
+notes: Electromagnetic force on a charged particle.
+
+orderKey: 01430  
+id: emp.weyl_tensor  
+symbol: C  
+notations: ["C_{ρσμν}", "Weyl tensor"]  
+keywords: ["Weyl tensor", "conformal curvature"]  
+signature: (0,4)-tensor  
+keyPatterns: ["C_{ρσμν}"]  
+keyEquations: []  
+notes: Conformal (trace-free) part of the Riemann curvature tensor.
+
+orderKey: 01431  
+id: emp.weyl_group  
+symbol: W  
+notations: ["Weyl group", "W"]  
+keywords: ["Weyl group"]  
+signature: group  
+keyPatterns: ["W(g)", "Weyl group"]  
+keyEquations: []  
+notes: Weyl group of a root system or Lie algebra.
+
+orderKey: 01440  
+id: emp.maxwell_boltzmann  
+symbol: Maxwell–Boltzmann  
+notations: ["Maxwell–Boltzmann distribution", "MB distribution"]  
+keywords: ["Maxwell–Boltzmann distribution", "Maxwellian"]  
+signature: distribution  
+keyPatterns: ["f(v) ∝ v² exp(-mv²/2kT)"]  
+keyEquations: ["f(v) = (m/2πkT)^{3/2} 4πv² exp(-mv²/2kT)"]  
+notes: Classical distribution of particle speeds in an ideal gas.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output
+
+orderKey: 01500  
+id: emp.metric  
+symbol: g  
+notations: ["g", "g_{μν}", "metric tensor"]  
+keywords: ["metric", "metric tensor", "Riemannian metric"]  
+signature: (0,2)-tensor  
+keyPatterns: ["g_{μν}", "g(X,Y)"]  
+keyEquations: ["g(X,Y) = g(Y,X)"]  
+notes: Metric tensor on a manifold.
+
+orderKey: 01501  
+id: emp.christoffel  
+symbol: Γ  
+notations: ["Γ", "Γ^{σ}_{μν}", "Christoffel symbols"]  
+keywords: ["Christoffel symbols", "connection coefficients"]  
+signature: connection  
+keyPatterns: ["Γ^{σ}_{μν}"]  
+keyEquations: ["Γ^{σ}{μν} = ½ g^{σρ}(∂μ g_{νρ} + ∂ν g{μρ} - ∂ρ g{μν})"]  
+notes: Christoffel symbols of the Levi-Civita connection.
+
+orderKey: 01502  
+id: emp.riemann  
+symbol: R  
+notations: ["R", "R^{ρ}_{σμν}", "Riemann tensor"]  
+keywords: ["Riemann curvature tensor", "Riemann tensor"]  
+signature: (1,3)-tensor  
+keyPatterns: ["R^{ρ}_{σμν}"]  
+keyEquations: []  
+notes: Riemann curvature tensor.
+
+orderKey: 01503  
+id: emp.ricci  
+symbol: Ric  
+notations: ["Ric", "R_{μν}", "Ricci tensor"]  
+keywords: ["Ricci tensor", "Ricci curvature"]  
+signature: (0,2)-tensor  
+keyPatterns: ["R_{μν}", "Ric(X,Y)"]  
+keyEquations: ["R_{μν} = R^{ρ}_{μρν}"]  
+notes: Ricci curvature tensor.
+
+orderKey: 01504  
+id: emp.scalarcurv  
+symbol: R  
+notations: ["R", "scalar curvature"]  
+keywords: ["scalar curvature", "Ricci scalar"]  
+signature: 0-ary (function)  
+keyPatterns: ["R"]  
+keyEquations: ["R = g^{μν} R_{μν}"]  
+notes: Scalar curvature.
+
+orderKey: 01505  
+id: emp.levicivita  
+symbol: ∇  
+notations: ["∇", "Levi-Civita connection"]  
+keywords: ["Levi-Civita connection", "covariant derivative"]  
+signature: connection  
+keyPatterns: ["∇_X Y"]  
+keyEquations: ["∇g = 0", "torsion-free"]  
+notes: Unique torsion-free metric-compatible connection.
+
+orderKey: 01510  
+id: emp.geodesic  
+symbol: geodesic  
+notations: ["geodesic"]  
+keywords: ["geodesic"]  
+signature: curve  
+keyPatterns: ["γ''(t) = 0", "∇_{γ'} γ' = 0"]  
+keyEquations: ["∇_{γ'} γ' = 0"]  
+notes: Geodesic equation (autoparallel curve).
+
+orderKey: 01511  
+id: emp.expmap  
+symbol: exp  
+notations: ["exp", "exp_p", "exponential map"]  
+keywords: ["exponential map"]  
+signature: 1-ary  
+keyPatterns: ["exp_p(v)"]  
+keyEquations: []  
+notes: Exponential map of a connection / Riemannian manifold.
+
+orderKey: 01512  
+id: emp.parallel  
+symbol: ∥  
+notations: ["∥", "parallel transport"]  
+keywords: ["parallel transport"]  
+signature: transport  
+keyPatterns: ["parallel transport"]  
+keyEquations: ["∇_X V = 0 along a curve"]  
+notes: Parallel transport of vectors along a curve.
+
+orderKey: 01520  
+id: emp.liebracket  
+symbol: [ , ]  
+notations: ["[X,Y]", "Lie bracket"]  
+keywords: ["Lie bracket", "commutator of vector fields"]  
+signature: 2-ary  
+keyPatterns: ["[X,Y]"]  
+keyEquations: ["[X,Y] = XY - YX"]  
+notes: Lie bracket of vector fields.
+
+orderKey: 01521  
+id: emp.liederv  
+symbol: ℒ  
+notations: ["ℒ", "Lie derivative"]  
+keywords: ["Lie derivative"]  
+signature: operator  
+keyPatterns: ["ℒ_X T"]  
+keyEquations: []  
+notes: Lie derivative along a vector field.
+
+orderKey: 01530  
+id: emp.exterior  
+symbol: d  
+notations: ["d", "exterior derivative"]  
+keywords: ["exterior derivative", "exterior differential"]  
+signature: operator  
+keyPatterns: ["dω"]  
+keyEquations: ["d² = 0"]  
+notes: Exterior derivative on differential forms.
+
+orderKey: 01531  
+id: emp.wedge  
+symbol: ∧  
+notations: ["∧", "wedge", "exterior product"]  
+keywords: ["wedge product", "exterior product"]  
+signature: 2-ary  
+keyPatterns: ["α ∧ β"]  
+keyEquations: ["α ∧ β = (-1)^{deg α · deg β} β ∧ α"]  
+notes: Exterior (wedge) product of differential forms.
+
+orderKey: 01532  
+id: emp.hodgedual  
+symbol: *  
+notations: ["*", "Hodge star", "Hodge dual"]  
+keywords: ["Hodge star", "Hodge dual"]  
+signature: operator  
+keyPatterns: ["*α"]  
+keyEquations: []  
+notes: Hodge star operator.
+
+Empirical Mathematical Symbol Library  
+Hellenic (Greek) mathematical symbols  
+Ordered segment
+
+Lowercase
+
+orderKey: 01600  
+id: emp.alpha  
+symbol: α  
+notations: ["α", "alpha"]  
+keywords: ["alpha", "angle", "angular acceleration", "fine structure", "root"]  
+signature: 0-ary / variable  
+keyPatterns: ["α"]  
+keyEquations: []  
+notes: Greek letter alpha. Commonly used for angles, angular quantities, coefficients, roots, and the fine-structure constant.
+
+orderKey: 01601  
+id: emp.beta  
+symbol: β  
+notations: ["β", "beta"]  
+keywords: ["beta", "angle", "beta function", "regression"]  
+signature: 0-ary / variable  
+keyPatterns: ["β"]  
+keyEquations: []  
+notes: Greek letter beta. Used for angles, rates, beta function, and coefficients.
+
+orderKey: 01602  
+id: emp.gamma  
+symbol: γ  
+notations: ["γ", "gamma"]  
+keywords: ["gamma", "photon", "Euler constant", "gamma function", "Christoffel"]  
+signature: 0-ary / variable  
+keyPatterns: ["γ"]  
+keyEquations: []  
+notes: Greek letter gamma. Common for photons, Euler-Mascheroni constant, gamma function, and paths.
+
+orderKey: 01603  
+id: emp.delta  
+symbol: δ  
+notations: ["δ", "delta"]  
+keywords: ["delta", "variation", "Kronecker delta", "Dirac delta", "increment"]  
+signature: 0-ary / operator  
+keyPatterns: ["δ", "δ_{ij}", "δ(x)"]  
+keyEquations: []  
+notes: Greek letter delta. Used for small variations, Kronecker delta, Dirac delta, and differences.
+
+orderKey: 01604  
+id: emp.epsilon  
+symbol: ε  
+notations: ["ε", "ϵ", "epsilon"]  
+keywords: ["epsilon", "small quantity", "permittivity", "error"]  
+signature: 0-ary / variable  
+keyPatterns: ["ε", "ϵ"]  
+keyEquations: []  
+notes: Greek letter epsilon (including lunate variant ϵ). Frequently used for small positive quantities and permittivity.
+
+orderKey: 01605  
+id: emp.zeta  
+symbol: ζ  
+notations: ["ζ", "zeta"]  
+keywords: ["zeta", "Riemann zeta", "damping"]  
+signature: 0-ary / variable  
+keyPatterns: ["ζ"]  
+keyEquations: []  
+notes: Greek letter zeta. Best known for the Riemann zeta function.
+
+orderKey: 01606  
+id: emp.eta  
+symbol: η  
+notations: ["η", "eta"]  
+keywords: ["eta", "efficiency", "viscosity", "Minkowski metric"]  
+signature: 0-ary / variable  
+keyPatterns: ["η"]  
+keyEquations: []  
+notes: Greek letter eta. Used for efficiency, viscosity, and the Minkowski metric η_{μν}.
+
+orderKey: 01607  
+id: emp.theta  
+symbol: θ  
+notations: ["θ", "ϑ", "theta"]  
+keywords: ["theta", "angle", "potential temperature", "Heaviside"]  
+signature: 0-ary / variable  
+keyPatterns: ["θ", "ϑ"]  
+keyEquations: []  
+notes: Greek letter theta (including variant ϑ). Standard symbol for angles.
+
+orderKey: 01608  
+id: emp.iota  
+symbol: ι  
+notations: ["ι", "iota"]  
+keywords: ["iota", "inclusion"]  
+signature: 0-ary / variable  
+keyPatterns: ["ι"]  
+keyEquations: []  
+notes: Greek letter iota. Sometimes used for inclusion maps.
+
+orderKey: 01609  
+id: emp.kappa  
+symbol: κ  
+notations: ["κ", "kappa"]  
+keywords: ["kappa", "curvature", "dielectric", "compressibility"]  
+signature: 0-ary / variable  
+keyPatterns: ["κ"]  
+keyEquations: []  
+notes: Greek letter kappa. Used for curvature, dielectric constant, and thermal conductivity.
+
+orderKey: 01610  
+id: emp.lambda  
+symbol: λ  
+notations: ["λ", "lambda"]  
+keywords: ["lambda", "eigenvalue", "wavelength", "Lebesgue measure", "lambda calculus"]  
+signature: 0-ary / variable  
+keyPatterns: ["λ"]  
+keyEquations: []  
+notes: Greek letter lambda. Extremely common for eigenvalues, wavelengths, and parameters.
+
+orderKey: 01611  
+id: emp.mu  
+symbol: μ  
+notations: ["μ", "mu"]  
+keywords: ["mu", "measure", "mean", "micro", "permeability", "chemical potential"]  
+signature: 0-ary / variable  
+keyPatterns: ["μ"]  
+keyEquations: []  
+notes: Greek letter mu. Used for measures, means, permeability, and the micro prefix.
+
+orderKey: 01612  
+id: emp.nu  
+symbol: ν  
+notations: ["ν", "nu"]  
+keywords: ["nu", "frequency", "neutrino", "Poisson ratio"]  
+signature: 0-ary / variable  
+keyPatterns: ["ν"]  
+keyEquations: []  
+notes: Greek letter nu. Common for frequency and kinematic viscosity.
+
+orderKey: 01613  
+id: emp.xi  
+symbol: ξ  
+notations: ["ξ", "xi"]  
+keywords: ["xi", "random variable", "correlation length", "damping"]  
+signature: 0-ary / variable  
+keyPatterns: ["ξ"]  
+keyEquations: []  
+notes: Greek letter xi. Often used for random variables and correlation lengths.
+
+orderKey: 01614  
+id: emp.omicron  
+symbol: ο  
+notations: ["ο", "omicron"]  
+keywords: ["omicron"]  
+signature: 0-ary / variable  
+keyPatterns: ["ο"]  
+keyEquations: []  
+notes: Greek letter omicron. Rarely used in mathematics due to resemblance to Latin o.
+
+orderKey: 01615  
+id: emp.pi  
+symbol: π  
+notations: ["π", "pi", "ϖ"]  
+keywords: ["pi", "circle constant", "prime counting", "projection"]  
+signature: 0-ary constant / variable  
+keyPatterns: ["π"]  
+keyEquations: []  
+notes: Greek letter pi. Circle constant and projection maps; variant ϖ sometimes appears.
+
+orderKey: 01616  
+id: emp.rho  
+symbol: ρ  
+notations: ["ρ", "ϱ", "rho"]  
+keywords: ["rho", "density", "correlation", "radial coordinate"]  
+signature: 0-ary / variable  
+keyPatterns: ["ρ", "ϱ"]  
+keyEquations: []  
+notes: Greek letter rho (including variant ϱ). Standard for density and radial distance.
+
+orderKey: 01617  
+id: emp.sigma  
+symbol: σ  
+notations: ["σ", "varsigma", "sigma"]  
+keywords: ["sigma", "summation", "standard deviation", "stress", "sigma-algebra"]  
+signature: 0-ary / operator  
+keyPatterns: ["σ", "ς"]  
+keyEquations: []  
+notes: Greek letter sigma (final form ς). Used for sums, standard deviation, and Pauli matrices.
+
+orderKey: 01618  
+id: emp.tau  
+symbol: τ  
+notations: ["τ", "tau"]  
+keywords: ["tau", "torque", "proper time", "shear stress", "golden ratio variant"]  
+signature: 0-ary / variable  
+keyPatterns: ["τ"]  
+keyEquations: []  
+notes: Greek letter tau. Common for proper time, torque, and lifetimes.
+
+orderKey: 01619  
+id: emp.upsilon  
+symbol: υ  
+notations: ["υ", "upsilon"]  
+keywords: ["upsilon"]  
+signature: 0-ary / variable  
+keyPatterns: ["υ"]  
+keyEquations: []  
+notes: Greek letter upsilon. Infrequently used in modern mathematical notation.
+
+orderKey: 01620  
+id: emp.phi  
+symbol: φ  
+notations: ["φ", "ϕ", "phi"]  
+keywords: ["phi", "golden ratio", "Euler totient", "phase", "scalar field"]  
+signature: 0-ary / variable  
+keyPatterns: ["φ", "ϕ"]  
+keyEquations: []  
+notes: Greek letter phi (including variant ϕ). Golden ratio, Euler’s totient, phase, and potential fields.
+
+orderKey: 01621  
+id: emp.chi  
+symbol: χ  
+notations: ["χ", "chi"]  
+keywords: ["chi", "characteristic", "chi-squared", "Euler characteristic"]  
+signature: 0-ary / variable  
+keyPatterns: ["χ"]  
+keyEquations: []  
+notes: Greek letter chi. Used for characteristic functions, Euler characteristic, and chi-squared distribution.
+
+orderKey: 01622  
+id: emp.psi  
+symbol: ψ  
+notations: ["ψ", "psi"]  
+keywords: ["psi", "wave function", "digamma", "stream function"]  
+signature: 0-ary / variable  
+keyPatterns: ["ψ"]  
+keyEquations: []  
+notes: Greek letter psi. Standard symbol for wave functions in quantum mechanics.
+
+orderKey: 01623  
+id: emp.omega  
+symbol: ω  
+notations: ["ω", "omega"]  
+keywords: ["omega", "angular frequency", "first infinite ordinal", "differential form"]  
+signature: 0-ary / variable  
+keyPatterns: ["ω"]  
+keyEquations: []  
+notes: Greek letter omega. Angular frequency, the first infinite ordinal, and differential forms.
+
+Uppercase
+
+orderKey: 01650  
+id: emp.Alpha  
+symbol: Α  
+notations: ["Α", "Alpha"]  
+keywords: ["Alpha"]  
+signature: 0-ary  
+keyPatterns: ["Α"]  
+keyEquations: []  
+notes: Capital Greek letter Alpha. Rarely distinguished from Latin A in mathematics.
+
+orderKey: 01651  
+id: emp.Beta  
+symbol: Β  
+notations: ["Β", "Beta"]  
+keywords: ["Beta"]  
+signature: 0-ary  
+keyPatterns: ["Β"]  
+keyEquations: []  
+notes: Capital Greek letter Beta.
+
+orderKey: 01652  
+id: emp.Gamma  
+symbol: Γ  
+notations: ["Γ", "Gamma"]  
+keywords: ["Gamma", "gamma function", "Christoffel", "circulation"]  
+signature: 0-ary / operator  
+keyPatterns: ["Γ", "Γ(z)"]  
+keyEquations: []  
+notes: Capital Greek letter Gamma. Gamma function, Christoffel symbols, and discrete groups.
+
+orderKey: 01653  
+id: emp.Delta  
+symbol: Δ  
+notations: ["Δ", "Delta"]  
+keywords: ["Delta", "Laplacian", "difference", "discriminant", "simplex"]  
+signature: 0-ary / operator  
+keyPatterns: ["Δ", "Δf"]  
+keyEquations: []  
+notes: Capital Greek letter Delta. Laplacian operator, finite differences, and the discriminant.
+
+orderKey: 01654  
+id: emp.Epsilon  
+symbol: Ε  
+notations: ["Ε", "Epsilon"]  
+keywords: ["Epsilon"]  
+signature: 0-ary  
+keyPatterns: ["Ε"]  
+keyEquations: []  
+notes: Capital Greek letter Epsilon.
+
+orderKey: 01655  
+id: emp.Zeta  
+symbol: Ζ  
+notations: ["Ζ", "Zeta"]  
+keywords: ["Zeta"]  
+signature: 0-ary  
+keyPatterns: ["Ζ"]  
+keyEquations: []  
+notes: Capital Greek letter Zeta.
+
+orderKey: 01656  
+id: emp.Eta  
+symbol: Η  
+notations: ["Η", "Eta"]  
+keywords: ["Eta"]  
+signature: 0-ary  
+keyPatterns: ["Η"]  
+keyEquations: []  
+notes: Capital Greek letter Eta.
+
+orderKey: 01657  
+id: emp.Theta  
+symbol: Θ  
+notations: ["Θ", "Theta"]  
+keywords: ["Theta", "big Theta", "asymptotic"]  
+signature: 0-ary / variable  
+keyPatterns: ["Θ"]  
+keyEquations: []  
+notes: Capital Greek letter Theta. Asymptotic notation Θ(·) and thermodynamic potentials.
+
+orderKey: 01658  
+id: emp.Iota  
+symbol: Ι  
+notations: ["Ι", "Iota"]  
+keywords: ["Iota"]  
+signature: 0-ary  
+keyPatterns: ["Ι"]  
+keyEquations: []  
+notes: Capital Greek letter Iota.
+
+orderKey: 01659  
+id: emp.Kappa  
+symbol: Κ  
+notations: ["Κ", "Kappa"]  
+keywords: ["Kappa"]  
+signature: 0-ary  
+keyPatterns: ["Κ"]  
+keyEquations: []  
+notes: Capital Greek letter Kappa.
+
+orderKey: 01660  
+id: emp.Lambda  
+symbol: Λ  
+notations: ["Λ", "Lambda"]  
+keywords: ["Lambda", "cosmological constant", "lattice"]  
+signature: 0-ary / variable  
+keyPatterns: ["Λ"]  
+keyEquations: []  
+notes: Capital Greek letter Lambda. Cosmological constant and exterior algebra.
+
+orderKey: 01661  
+id: emp.Mu  
+symbol: Μ  
+notations: ["Μ", "Mu"]  
+keywords: ["Mu"]  
+signature: 0-ary  
+keyPatterns: ["Μ"]  
+keyEquations: []  
+notes: Capital Greek letter Mu.
+
+orderKey: 01662  
+id: emp.Nu  
+symbol: Ν  
+notations: ["Ν", "Nu"]  
+keywords: ["Nu"]  
+signature: 0-ary  
+keyPatterns: ["Ν"]  
+keyEquations: []  
+notes: Capital Greek letter Nu.
+
+orderKey: 01663  
+id: emp.Xi  
+symbol: Ξ  
+notations: ["Ξ", "Xi"]  
+keywords: ["Xi"]  
+signature: 0-ary  
+keyPatterns: ["Ξ"]  
+keyEquations: []  
+notes: Capital Greek letter Xi.
+
+orderKey: 01664  
+id: emp.Omicron  
+symbol: Ο  
+notations: ["Ο", "Omicron"]  
+keywords: ["Omicron"]  
+signature: 0-ary  
+keyPatterns: ["Ο"]  
+keyEquations: []  
+notes: Capital Greek letter Omicron.
+
+orderKey: 01665  
+id: emp.Pi  
+symbol: Π  
+notations: ["Π", "Pi"]  
+keywords: ["Pi", "product", "plane"]  
+signature: operator / constant  
+keyPatterns: ["Π", "∏"]  
+keyEquations: []  
+notes: Capital Greek letter Pi. Product symbol and projection operators.
+
+orderKey: 01666  
+id: emp.Rho  
+symbol: Ρ  
+notations: ["Ρ", "Rho"]  
+keywords: ["Rho"]  
+signature: 0-ary  
+keyPatterns: ["Ρ"]  
+keyEquations: []  
+notes: Capital Greek letter Rho.
+
+orderKey: 01667  
+id: emp.Sigma  
+symbol: Σ  
+notations: ["Σ", "Sigma"]  
+keywords: ["Sigma", "summation", "covariance", "surface"]  
+signature: operator  
+keyPatterns: ["Σ", "∑"]  
+keyEquations: []  
+notes: Capital Greek letter Sigma. Summation symbol and covariance matrices.
+
+orderKey: 01668  
+id: emp.Tau  
+symbol: Τ  
+notations: ["Τ", "Tau"]  
+keywords: ["Tau"]  
+signature: 0-ary  
+keyPatterns: ["Τ"]  
+keyEquations: []  
+notes: Capital Greek letter Tau.
+
+orderKey: 01669  
+id: emp.Upsilon  
+symbol: Υ  
+notations: ["Υ", "Upsilon"]  
+keywords: ["Upsilon"]  
+signature: 0-ary  
+keyPatterns: ["Υ"]  
+keyEquations: []  
+notes: Capital Greek letter Upsilon.
+
+orderKey: 01670  
+id: emp.Phi  
+symbol: Φ  
+notations: ["Φ", "Phi"]  
+keywords: ["Phi", "potential", "golden ratio conjugate", "cumulative distribution"]  
+signature: 0-ary / variable  
+keyPatterns: ["Φ"]  
+keyEquations: []  
+notes: Capital Greek letter Phi. Scalar potentials and the cumulative normal distribution.
+
+orderKey: 01671  
+id: emp.Chi  
+symbol: Χ  
+notations: ["Χ", "Chi"]  
+keywords: ["Chi"]  
+signature: 0-ary  
+keyPatterns: ["Χ"]  
+keyEquations: []  
+notes: Capital Greek letter Chi.
+
+orderKey: 01672  
+id: emp.Psi  
+symbol: Ψ  
+notations: ["Ψ", "Psi"]  
+keywords: ["Psi", "wave function", "stream function"]  
+signature: 0-ary / variable  
+keyPatterns: ["Ψ"]  
+keyEquations: []  
+notes: Capital Greek letter Psi. Often used for wave functions and stream functions.
+
+orderKey: 01673  
+id: emp.Omega  
+symbol: Ω  
+notations: ["Ω", "Omega"]  
+keywords: ["Omega", "ohm", "sample space", "solid angle", "asymptotic"]  
+signature: 0-ary / variable  
+keyPatterns: ["Ω"]  
+keyEquations: []  
+notes: Capital Greek letter Omega. Sample space, solid angle, ohm, and asymptotic notation Ω(·).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols extracted from the supplied expression)
+
+orderKey: 01700  
+id: emp.defeq  
+symbol: ≔  
+notations: ["≔", ":=", "defined as"]  
+keywords: ["defined as", "definition", "is defined by"]  
+signature: 2-ary infix  
+keyPatterns: ["x ≔ e", "f(x) ≔ …"]  
+keyEquations: []  
+notes: Definitional equality / “is defined as”.
+
+orderKey: 01701  
+id: emp.triangleq  
+symbol: ≜  
+notations: ["≜", "eqdef", "defined equal"]  
+keywords: ["defined equal", "equal by definition"]  
+signature: 2-ary infix  
+keyPatterns: ["x ≜ e"]  
+keyEquations: []  
+notes: Alternative “equal by definition” symbol.
+
+orderKey: 01702  
+id: emp.uniqueexists  
+symbol: ∃!  
+notations: ["∃!", "exists unique"]  
+keywords: ["unique existence", "exists uniquely", "there exists exactly one"]  
+signature: binder  
+keyPatterns: ["∃!x φ"]  
+keyEquations: ["∃!x φ ↔ ∃x (φ ∧ ∀y (φ[y/x] → y = x))"]  
+notes: Unique existential quantifier.
+
+orderKey: 01703  
+id: emp.box  
+symbol: □  
+notations: ["□", "box", "necessity"]  
+keywords: ["box", "necessity", "must", "end of proof"]  
+signature: 1-ary / 0-ary  
+keyPatterns: ["□φ", "□"]  
+keyEquations: []  
+notes: Modal necessity operator, or end-of-proof marker (QED).
+
+orderKey: 01704  
+id: emp.restriction  
+symbol: ↾  
+notations: ["↾", "restriction", "|"]  
+keywords: ["restriction", "restricted to"]  
+signature: 2-ary  
+keyPatterns: ["f ↾ A", "σ↾A_i"]  
+keyEquations: []  
+notes: Function or relation restricted to a subset.
+
+orderKey: 01705  
+id: emp.turnstile  
+symbol: ⊢  
+notations: ["⊢", "proves", "syntactic consequence"]  
+keywords: ["turnstile", "provable", "syntactic entailment"]  
+signature: 2-ary  
+keyPatterns: ["Γ ⊢ φ", "Γ ⊢^ ϕ"]  
+keyEquations: []  
+notes: Syntactic consequence / provability relation.
+
+orderKey: 01706  
+id: emp.models  
+symbol: ⊨  
+notations: ["⊨", "models", "entails", "semantic consequence"]  
+keywords: ["double turnstile", "semantic entailment", "models"]  
+signature: 2-ary  
+keyPatterns: ["Γ ⊨ φ", "Δ ⊨ (φ,ψ)"]  
+keyEquations: []  
+notes: Semantic consequence / satisfaction relation.
+
+orderKey: 01707  
+id: emp.realpart  
+symbol: Re  
+notations: ["Re", "ℜ", "real part"]  
+keywords: ["real part"]  
+signature: 1-ary  
+keyPatterns: ["Re(z)", "ℜ(z)"]  
+keyEquations: ["z = Re(z) + i Im(z)"]  
+notes: Real part of a complex number.
+
+orderKey: 01708  
+id: emp.imagpart  
+symbol: Im  
+notations: ["Im", "ℑ", "imaginary part"]  
+keywords: ["imaginary part"]  
+signature: 1-ary  
+keyPatterns: ["Im(z)", "ℑ(z)"]  
+keyEquations: ["z = Re(z) + i Im(z)"]  
+notes: Imaginary part of a complex number.
+
+orderKey: 01709  
+id: emp.circledast  
+symbol: ⊛  
+notations: ["⊛", "circled asterisk"]  
+keywords: ["circled asterisk", "binary operation"]  
+signature: 2-ary infix  
+keyPatterns: ["φ ⊛ ψ", "f_⊛"]  
+keyEquations: []  
+notes: Generic circled binary operator (context-dependent algebraic or logical operation).
+
+orderKey: 01710  
+id: emp.disjointunion  
+symbol: ∐  
+notations: ["∐", "⊔", "disjoint union", "coproduct"]  
+keywords: ["disjoint union", "coproduct", "tagged union"]  
+signature: 2-ary / indexed  
+keyPatterns: ["∐_i A_i", "D = ∐_i∈I A_i"]  
+keyEquations: ["A_i ∩ A_j = ∅ (i ≠ j)"]  
+notes: Disjoint union / categorical coproduct (reinforces earlier entry).
+
+orderKey: 01711  
+id: emp.nonzero  
+symbol: ℤ\{0}  
+notations: ["ℤ\\{0}", "ℤ≠0", "non-zero integers"]  
+keywords: ["non-zero integers"]  
+signature: set  
+keyPatterns: ["ℤ\\{0}"]  
+keyEquations: ["n ∈ ℤ\\{0} ↔ n ∈ ℤ ∧ n ≠ 0"]  
+notes: Set of non-zero integers.
+
+orderKey: 01712  
+id: emp.implies  
+symbol: ⟹  
+notations: ["⟹", "⇒", "implies"]  
+keywords: ["implies", "strong implication"]  
+signature: 2-ary infix  
+keyPatterns: ["P ⟹ Q"]  
+keyEquations: []  
+notes: Implication arrow (variant of → / ⇒).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Integrals + remaining symbols from the Telescope Argument expression)
+
+Integrals
+
+orderKey: 01800  
+id: emp.integral  
+symbol: ∫  
+notations: ["∫", "integral"]  
+keywords: ["integral", "indefinite integral"]  
+signature: binder / operator  
+keyPatterns: ["∫ f", "∫ f(x) dx"]  
+keyEquations: []  
+notes: Indefinite integral / antiderivative symbol.
+
+orderKey: 01801  
+id: emp.definite_integral  
+symbol: ∫_a^b  
+notations: ["∫_a^b", "definite integral"]  
+keywords: ["definite integral"]  
+signature: binder  
+keyPatterns: ["∫_a^b f(x) dx", "∫₀¹ isin(2πx) dx"]  
+keyEquations: []  
+notes: Definite integral from a to b.
+
+orderKey: 01802  
+id: emp.contour_integral  
+symbol: ∮  
+notations: ["∮", "contour integral", "closed integral"]  
+keywords: ["contour integral", "closed path integral"]  
+signature: binder  
+keyPatterns: ["∮_Γ f(z) dz"]  
+keyEquations: []  
+notes: Integral over a closed contour.
+
+orderKey: 01803  
+id: emp.complex_contour  
+symbol: 1/(2πi) ∫  
+notations: ["1/(2πi) ∫_Γ", "Cauchy integral"]  
+keywords: ["Cauchy integral formula", "winding number integral"]  
+signature: operator  
+keyPatterns: ["1/(2πi) ∫Γ dz/z", "1/(2πi) ∫ΓR dz/z"]  
+keyEquations: ["1/(2πi) ∫_Γ dz/z = winding number"]  
+notes: Normalized contour integral appearing in residue theorem and winding numbers.
+
+orderKey: 01804  
+id: emp.line_integral  
+symbol: ∫_γ  
+notations: ["∫_γ", "line integral"]  
+keywords: ["line integral", "path integral"]  
+signature: binder  
+keyPatterns: ["∫_γ f dz"]  
+keyEquations: []  
+notes: Integral along a path γ.
+
+Remaining symbols from the expression
+
+orderKey: 01810  
+id: emp.direct_sum  
+symbol: ⨁  
+notations: ["⨁", "⊕", "direct sum"]  
+keywords: ["direct sum", "direct sum of spaces"]  
+signature: 2-ary / indexed  
+keyPatterns: ["⨁_i V_i", "⋃_i A_i = ⨁_i V_i"]  
+keyEquations: []  
+notes: Direct sum of vector spaces or modules.
+
+orderKey: 01811  
+id: emp.approx  
+symbol: ≈  
+notations: ["≈", "approx", "approximately"]  
+keywords: ["approximately equal", "approximation"]  
+signature: 2-ary infix  
+keyPatterns: ["x ≈ y"]  
+keyEquations: []  
+notes: Approximately equal to.
+
+orderKey: 01812  
+id: emp.arctan  
+symbol: arctan  
+notations: ["arctan", "tan⁻¹", "atan"]  
+keywords: ["arctangent", "inverse tangent"]  
+signature: 1-ary  
+keyPatterns: ["arctan(x)", "arctan(2π)"]  
+keyEquations: ["tan(arctan(x)) = x"]  
+notes: Inverse tangent function.
+
+orderKey: 01813  
+id: emp.arg  
+symbol: arg  
+notations: ["arg", "Arg", "argument"]  
+keywords: ["argument", "complex argument", "phase"]  
+signature: 1-ary  
+keyPatterns: ["arg(z)", "arg(z_{n+1}/z_n)"]  
+keyEquations: ["z = |z| e^{i arg(z)}"]  
+notes: Argument (phase) of a complex number.
+
+orderKey: 01814  
+id: emp.onesided_limit  
+symbol: →0⁺  
+notations: ["→0⁺", "t→0⁺", "right-hand limit"]  
+keywords: ["one-sided limit", "right-hand limit", "approach from above"]  
+signature: limit notation  
+keyPatterns: ["lim_{t→0⁺}", "t → 0⁺"]  
+keyEquations: []  
+notes: Limit as the variable approaches a value from the positive side.
+
+orderKey: 01815  
+id: emp.infty_limit  
+symbol: lim_{→∞}  
+notations: ["lim_{i→∞}", "lim_{N→∞}"]  
+keywords: ["limit at infinity"]  
+signature: binder  
+keyPatterns: ["lim_{i→∞} x_i", "lim_{N→∞} Φ_N"]  
+keyEquations: []  
+notes: Limit as the index tends to infinity.
+
+orderKey: 01816  
+id: emp.complex_exp  
+symbol: e^{iϕ}  
+notations: ["e^{iϕ}", "cis", "complex exponential"]  
+keywords: ["complex exponential", "Euler formula"]  
+signature: expression  
+keyPatterns: ["e^{i ϕ_x(n)}", "e^{i ϕ_x(t)}"]  
+keyEquations: ["e^{iθ} = cos θ + i sin θ"]  
+notes: Complex exponential on the unit circle.
+
+orderKey: 01817  
+id: emp.winding  
+symbol: winding number  
+notations: ["winding number", "wind", "Ind"]  
+keywords: ["winding number", "index"]  
+signature: 1-ary / 2-ary  
+keyPatterns: ["1/(2πi) ∫_Γ dz/z = ½"]  
+keyEquations: ["winding number around 0"]  
+notes: Winding number of a closed curve about a point (here appearing as ½).
+
+orderKey: 01818  
+id: emp.half  
+symbol: ½  
+notations: ["½", "1/2", "one half"]  
+keywords: ["one half", "half"]  
+signature: constant  
+keyPatterns: ["½"]  
+keyEquations: ["½ = 1/2"]  
+notes: The rational number one half.
+
+orderKey: 01819  
+id: emp.longarrow  
+symbol: ⟶  
+notations: ["⟶", "longrightarrow"]  
+keywords: ["long right arrow", "tends to", "maps to"]  
+signature: 2-ary  
+keyPatterns: ["a ⟶ b"]  
+keyEquations: []  
+notes: Long rightwards arrow (limit or mapping).
+
+orderKey: 01820  
+id: emp.union  
+symbol: ⋃  
+notations: ["⋃", "bigcup", "union"]  
+keywords: ["indexed union", "union"]  
+signature: indexed  
+keyPatterns: ["⋃_{i∈I} A_i"]  
+keyEquations: []  
+notes: Indexed / general union (reinforces earlier ∪ entry).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols extracted from the MICHAEL framework code)
+
+orderKey: 01900  
+id: emp.norm  
+symbol: ‖ · ‖  
+notations: ["‖h‖", "||h||", "norm"]  
+keywords: ["norm", "Euclidean norm", "modulus", "length"]  
+signature: 1-ary  
+keyPatterns: ["‖h‖", "||h||"]  
+keyEquations: ["‖ĥ‖ = 1", "ĥ = h / ‖h‖"]  
+notes: Norm (length) of a vector or complex number.
+
+orderKey: 01901  
+id: emp.modulus  
+symbol: | · |  
+notations: ["|z|", "abs", "modulus"]  
+keywords: ["modulus", "absolute value", "complex modulus"]  
+signature: 1-ary  
+keyPatterns: ["|z|", "abs(z)"]  
+keyEquations: ["|z| = √(Re(z)² + Im(z)²)"]  
+notes: Modulus of a complex number (also used for absolute value).
+
+orderKey: 01902  
+id: emp.unitvector  
+symbol: ĥ  
+notations: ["ĥ", "h-hat", "unit vector"]  
+keywords: ["unit vector", "normalized vector"]  
+signature: 0-ary / derived  
+keyPatterns: ["ĥ = h / ‖h‖"]  
+keyEquations: ["‖ĥ‖ = 1"]  
+notes: Unit vector obtained by normalizing h.
+
+orderKey: 01903  
+id: emp.cross  
+symbol: ×  
+notations: ["×", "cross", "vector product"]  
+keywords: ["cross product", "vector product"]  
+signature: 2-ary infix  
+keyPatterns: ["r × p", "L = r × p"]  
+keyEquations: []  
+notes: Cross product of vectors (classical angular momentum).
+
+orderKey: 01904  
+id: emp.factorial  
+symbol: !  
+notations: ["!", "factorial"]  
+keywords: ["factorial"]  
+signature: 1-ary postfix  
+keyPatterns: ["N!", "n!"]  
+keyEquations: ["n! = n · (n-1)!", "0! = 1"]  
+notes: Factorial of a non-negative integer.
+
+orderKey: 01905  
+id: emp.ln  
+symbol: ln  
+notations: ["ln", "log", "natural logarithm"]  
+keywords: ["natural logarithm", "logarithm base e"]  
+signature: 1-ary  
+keyPatterns: ["ln(N)", "ln(N!)"]  
+keyEquations: ["ln(e^x) = x"]  
+notes: Natural logarithm.
+
+orderKey: 01906  
+id: emp.stirling  
+symbol: Stirling  
+notations: ["Stirling", "Stirling approximation"]  
+keywords: ["Stirling approximation", "Stirling’s formula"]  
+signature: approximation  
+keyPatterns: ["ln(N!) ≈ N ln N − N + ½ ln(2πN)"]  
+keyEquations: ["ln(N!) ≈ N ln N − N + ½ ln(2πN)"]  
+notes: Stirling’s approximation for the logarithm of the factorial.
+
+orderKey: 01907  
+id: emp.euler_limit  
+symbol: (1 + iθ/n)^n  
+notations: ["(1 + iθ/n)^n", "Euler sequential"]  
+keywords: ["Euler limit", "sequential definition of exponential"]  
+signature: sequence  
+keyPatterns: ["(1 + iθ/n)^n → e^{iθ}"]  
+keyEquations: ["lim_{n→∞} (1 + iθ/n)^n = e^{iθ}"]  
+notes: Sequential limit definition of the complex exponential.
+
+orderKey: 01908  
+id: emp.unit_circle  
+symbol: e^{i 2π t}  
+notations: ["e^{i 2π t}", "exp(i 2π t)"]  
+keywords: ["unit circle", "pure rotation"]  
+signature: path  
+keyPatterns: ["z(t) = exp(i 2π t)", "t ∈ [0,1]"]  
+keyEquations: ["|z(t)| = 1"]  
+notes: Parametrization of the unit circle (one full revolution for t ∈ [0,1]).
+
+orderKey: 01909  
+id: emp.angular_momentum  
+symbol: L  
+notations: ["L", "angular momentum"]  
+keywords: ["angular momentum", "classical angular momentum"]  
+signature: vector  
+keyPatterns: ["L = r × p"]  
+keyEquations: ["L = r × p"]  
+notes: Classical angular momentum.
+
+orderKey: 01910  
+id: emp.magnetic_quantum  
+symbol: m_J  
+notations: ["m_J", "mJ"]  
+keywords: ["magnetic quantum number", "projection quantum number"]  
+signature: quantum number  
+keyPatterns: ["m_J ∈ {-J, …, +J}"]  
+keyEquations: ["there are 2J+1 distinct values"]  
+notes: Magnetic quantum number associated with angular momentum J.
+
+orderKey: 01911  
+id: emp.multiplicity  
+symbol: M  
+notations: ["M", "multiplicity"]  
+keywords: ["multiplicity", "degeneracy"]  
+signature: integer  
+keyPatterns: ["M = 2J + 1"]  
+keyEquations: ["M = 2J + 1"]  
+notes: Spectroscopic multiplicity (number of distinct m_J values).
+
+orderKey: 01912  
+id: emp.speed_of_light  
+symbol: c  
+notations: ["c", "speed of light"]  
+keywords: ["speed of light", "vacuum speed of light"]  
+signature: constant  
+keyPatterns: ["c = 299792458 m/s"]  
+keyEquations: []  
+notes: Exact speed of light in vacuum.
+
+orderKey: 01913  
+id: emp.interval_01  
+symbol: [0,1]  
+notations: ["[0,1]", "I = [0,1]"]  
+keywords: ["unit interval", "closed unit interval"]  
+signature: set  
+keyPatterns: ["t ∈ [0,1]"]  
+keyEquations: []  
+notes: Closed unit interval used for parametrization.
+
+orderKey: 01914  
+id: emp.area_circle  
+symbol: π r²  
+notations: ["π r²", "area of circle"]  
+keywords: ["area of disk", "circle area"]  
+signature: expression  
+keyPatterns: ["A = π r²"]  
+keyEquations: ["A = π r²"]  
+notes: Area of a disk of radius r (unit circle when r = 1).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the supplied expression)
+
+orderKey: 02000  
+id: emp.equiv  
+symbol: ≡  
+notations: ["≡", "equiv", "identical to"]  
+keywords: ["identical to", "equivalent to", "congruence", "definitional equivalence"]  
+signature: 2-ary infix  
+keyPatterns: ["α ≡ ω", "x ≡ y"]  
+keyEquations: []  
+notes: Identity / definitional equivalence / congruence relation.
+
+orderKey: 02001  
+id: emp.holonomy  
+symbol: Hol  
+notations: ["Hol", "Hol(γ)", "holonomy"]  
+keywords: ["holonomy", "holonomy of a loop"]  
+signature: 1-ary  
+keyPatterns: ["Hol(γ)", "Hol(γ) = e^{iϕ}"]  
+keyEquations: []  
+notes: Holonomy of a closed path γ (parallel transport around a loop).
+
+orderKey: 02002  
+id: emp.angular_freq  
+symbol: ω  
+notations: ["ω", "omega", "angular frequency"]  
+keywords: ["angular frequency", "angular speed"]  
+signature: 0-ary / variable  
+keyPatterns: ["ω = 2πf", "α ≡ ω"]  
+keyEquations: ["ω = 2πf"]  
+notes: Angular frequency (already present as Greek letter; reinforced here with the standard relation to ordinary frequency).
+
+orderKey: 02003  
+id: emp.frequency  
+symbol: f  
+notations: ["f", "ν", "frequency"]  
+keywords: ["frequency", "ordinary frequency"]  
+signature: 0-ary / variable  
+keyPatterns: ["f", "ω = 2πf"]  
+keyEquations: ["ω = 2πf"]  
+notes: Ordinary (cyclic) frequency.
+
+orderKey: 02004  
+id: emp.radians  
+symbol: rad  
+notations: ["rad", "radians", "rads"]  
+keywords: ["radian", "radians"]  
+signature: unit  
+keyPatterns: ["τ_rads", "θ in radians"]  
+keyEquations: ["2π rad = 1 full turn"]  
+notes: Radian unit of angle.
+
+orderKey: 02005  
+id: emp.phase  
+symbol: ϕ  
+notations: ["ϕ", "φ", "phase"]  
+keywords: ["phase", "phase angle"]  
+signature: 0-ary / variable  
+keyPatterns: ["ϕ_N", "e^{iϕ}"]  
+keyEquations: []  
+notes: Phase angle (reinforcement of Greek phi in the context of complex exponential and holonomy).
+
+orderKey: 02006  
+id: emp.negone  
+symbol: −1  
+notations: ["−1", "-1"]  
+keywords: ["negative one", "minus one"]  
+signature: constant  
+keyPatterns: ["e^{iϕ} = −1"]  
+keyEquations: ["e^{iπ} = −1"]  
+notes: The additive inverse of the multiplicative identity (appears frequently in special values of the complex exponential).
+
+orderKey: 02007  
+id: emp.two_pi  
+symbol: 2π  
+notations: ["2π", "two pi"]  
+keywords: ["two pi", "full turn"]  
+signature: constant  
+keyPatterns: ["2π", "e^{ln τ} = 2π"]  
+keyEquations: ["2π rad = full circle"]  
+notes: The constant 2π (full circle in radians).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the Arcan(τ) / steered softmax text)
+
+orderKey: 02100  
+id: emp.softmax  
+symbol: softmax  
+notations: ["softmax", "softargmax"]  
+keywords: ["softmax", "normalized exponential"]  
+signature: operator  
+keyPatterns: ["softmax(z)", "softmax(z/τ)"]  
+keyEquations: ["softmax(z)_v = exp(z_v) / ∑_u exp(z_u)"]  
+notes: Softmax function that maps logits to a probability distribution.
+
+orderKey: 02101  
+id: emp.muchless  
+symbol: ≪  
+notations: ["≪", "ll", "much less than"]  
+keywords: ["much less than", "negligible compared to"]  
+signature: 2-ary infix  
+keyPatterns: ["a ≪ 1", "∑_{r∈R} P(r) ≪ 1"]  
+keyEquations: []  
+notes: Much less than (asymptotically or practically negligible).
+
+orderKey: 02102  
+id: emp.bigtheta  
+symbol: Θ  
+notations: ["Θ", "big Theta", "Theta"]  
+keywords: ["big Theta", "asymptotic tight bound"]  
+signature: asymptotic notation  
+keyPatterns: ["Θ(n²d)", "f(n) = Θ(g(n))"]  
+keyEquations: []  
+notes: Big-Theta asymptotic notation (tight bound). Capital Theta already existed as Greek letter; reinforced here in asymptotic usage.
+
+orderKey: 02103  
+id: emp.sin  
+symbol: sin  
+notations: ["sin", "sine"]  
+keywords: ["sine"]  
+signature: 1-ary  
+keyPatterns: ["sin α", "sin θ"]  
+keyEquations: ["sin²θ + cos²θ = 1"]  
+notes: Sine function.
+
+orderKey: 02104  
+id: emp.cos  
+symbol: cos  
+notations: ["cos", "cosine"]  
+keywords: ["cosine"]  
+signature: 1-ary  
+keyPatterns: ["cos α", "cos θ"]  
+keyEquations: ["sin²θ + cos²θ = 1"]  
+notes: Cosine function.
+
+orderKey: 02105  
+id: emp.tan  
+symbol: tan  
+notations: ["tan", "tangent"]  
+keywords: ["tangent"]  
+signature: 1-ary  
+keyPatterns: ["tan α", "tan θ"]  
+keyEquations: ["tan θ = sin θ / cos θ"]  
+notes: Tangent function.
+
+orderKey: 02106  
+id: emp.hypotenuse  
+symbol: hypotenuse  
+notations: ["hypotenuse", "hypot"]  
+keywords: ["hypotenuse"]  
+signature: geometric quantity  
+keyPatterns: ["hypotenuse"]  
+keyEquations: []  
+notes: Longest side of a right triangle (opposite the right angle).
+
+orderKey: 02107  
+id: emp.logits  
+symbol: z  
+notations: ["z", "logits"]  
+keywords: ["logits", "unnormalized log-probabilities"]  
+signature: vector  
+keyPatterns: ["z_t", "z_{t,v}", "softmax(z/τ)"]  
+keyEquations: []  
+notes: Logits (raw scores) that are fed into the softmax.
+
+orderKey: 02108  
+id: emp.tau_arcan  
+symbol: τ  
+notations: ["τ", "tau", "Arcan tau"]  
+keywords: ["tau", "circle constant", "temperature"]  
+signature: constant  
+keyPatterns: ["τ = 2π", "z/τ"]  
+keyEquations: ["τ = 2π"]  
+notes: Circle constant identified with the temperature parameter (Arcan(τ) family). Greek tau already existed; reinforced with the exact definition τ = 2π.
+
+orderKey: 02109  
+id: emp.half_angle  
+symbol: α  
+notations: ["α", "half-angle"]  
+keywords: ["half-angle"]  
+signature: angle  
+keyPatterns: ["α = ½ arctan(2π)"]  
+keyEquations: ["α = θ/2"]  
+notes: Half-angle derived from θ = arctan(τ) (reinforcement of Greek alpha in this geometric context).
+
+orderKey: 02110  
+id: emp.angular_separation  
+symbol: ψ  
+notations: ["ψ", "angular separation"]  
+keywords: ["angular separation"]  
+signature: angle  
+keyPatterns: ["ψ = θ − ϕ"]  
+keyEquations: []  
+notes: Angular separation defined as θ − ϕ (reinforcement of Greek psi).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the complete list of key equations)
+
+orderKey: 02200  
+id: emp.entropy  
+symbol: H  
+notations: ["H", "H(P)", "Shannon entropy"]  
+keywords: ["Shannon entropy", "entropy", "information entropy"]  
+signature: 1-ary  
+keyPatterns: ["H(P)", "H(P(λ))", "−∑ P_i log P_i"]  
+keyEquations: ["H(P) = −∑_i P_i log P_i"]  
+notes: Shannon entropy of a discrete probability distribution.
+
+orderKey: 02201  
+id: emp.log2  
+symbol: log₂  
+notations: ["log₂", "log_2", "lb"]  
+keywords: ["binary logarithm", "log base 2"]  
+signature: 1-ary  
+keyPatterns: ["log₂ P_i"]  
+keyEquations: ["log₂ x = ln x / ln 2"]  
+notes: Logarithm base 2 (common in information theory).
+
+orderKey: 02202  
+id: emp.log  
+symbol: log  
+notations: ["log", "logarithm"]  
+keywords: ["logarithm"]  
+signature: 1-ary  
+keyPatterns: ["log P_i"]  
+keyEquations: []  
+notes: Logarithm (base context-dependent; often natural or base 2 in information theory).
+
+orderKey: 02203  
+id: emp.degree  
+symbol: °  
+notations: ["°", "deg", "degree"]  
+keywords: ["degree", "angular degree"]  
+signature: unit  
+keyPatterns: ["80.9569°", "θ ≈ 80.9569°"]  
+keyEquations: ["180° = π rad"]  
+notes: Degree unit of angle.
+
+orderKey: 02204  
+id: emp.sqrt  
+symbol: √  
+notations: ["√", "sqrt", "square root"]  
+keywords: ["square root"]  
+signature: 1-ary  
+keyPatterns: ["√d_k", "√x"]  
+keyEquations: ["(√x)² = x  (x ≥ 0)"]  
+notes: Principal square root.
+
+orderKey: 02205  
+id: emp.transpose  
+symbol: ⊤  
+notations: ["⊤", "^T", "transpose"]  
+keywords: ["transpose", "matrix transpose"]  
+signature: 1-ary postfix  
+keyPatterns: ["K_t^⊤", "A^⊤"]  
+keyEquations: ["(A^⊤)^⊤ = A"]  
+notes: Matrix (or vector) transpose. Capital top/tee already existed; reinforced in linear-algebra usage.
+
+orderKey: 02206  
+id: emp.attention  
+symbol: A_t  
+notations: ["A_t", "Attention"]  
+keywords: ["attention matrix", "attention weights"]  
+signature: matrix  
+keyPatterns: ["A_t = softmax(Q_t K_t^⊤ / (√d_k · τ))"]  
+keyEquations: []  
+notes: Attention weights matrix in transformer-style models.
+
+orderKey: 02207  
+id: emp.query_key  
+symbol: Q, K  
+notations: ["Q", "K", "query", "key"]  
+keywords: ["query matrix", "key matrix"]  
+signature: matrices  
+keyPatterns: ["Q_t", "K_t"]  
+keyEquations: []  
+notes: Query and Key matrices in attention mechanisms.
+
+orderKey: 02208  
+id: emp.residual_delta  
+symbol: δ  
+notations: ["δ", "δ_residual", "delta"]  
+keywords: ["residual", "angular residual", "increment"]  
+signature: variable  
+keyPatterns: ["δ_residual", "θ_effective = θ_base + n·δ"]  
+keyEquations: []  
+notes: Small residual angle or increment (reinforcement of Greek delta in this context).
+
+orderKey: 02209  
+id: emp.absolute_sin  
+symbol: |sin|  
+notations: ["|sin|", "absolute sine"]  
+keywords: ["absolute value of sine"]  
+signature: 1-ary  
+keyPatterns: ["|sin(2πx)|"]  
+keyEquations: []  
+notes: Absolute value composed with the sine function.
+
+orderKey: 02210  
+id: emp.polar  
+symbol: polar  
+notations: ["x = τ cos t", "y = τ sin t"]  
+keywords: ["polar coordinates", "polar identification"]  
+signature: coordinate relation  
+keyPatterns: ["x(λ) = τ(λ) cos t(λ)", "y(λ) = τ(λ) sin t(λ)"]  
+keyEquations: ["x = τ cos t", "y = τ sin t"]  
+notes: Polar-coordinate identification relating Cartesian and polar forms.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the Master Equations List)
+
+orderKey: 02300  
+id: emp.hubble  
+symbol: H(z)  
+notations: ["H(z)", "Hubble parameter", "Heff", "Hbase"]  
+keywords: ["Hubble parameter", "expansion rate"]  
+signature: function of redshift  
+keyPatterns: ["H(z)", "Heff(z)", "Hbase(z)"]  
+keyEquations: []  
+notes: Hubble parameter as a function of redshift.
+
+orderKey: 02301  
+id: emp.log10  
+symbol: log₁₀  
+notations: ["log₁₀", "log_10", "lg"]  
+keywords: ["common logarithm", "log base 10"]  
+signature: 1-ary  
+keyPatterns: ["log₁₀(1+z)"]  
+keyEquations: ["log₁₀ x = ln x / ln 10"]  
+notes: Logarithm base 10.
+
+orderKey: 02302  
+id: emp.comoving_distance  
+symbol: χ(z)  
+notations: ["χ(z)", "comoving distance"]  
+keywords: ["comoving distance"]  
+signature: 1-ary  
+keyPatterns: ["χ(z) = ∫₀ᶻ c dz' / H(z')"]  
+keyEquations: []  
+notes: Line-of-sight comoving distance.
+
+orderKey: 02303  
+id: emp.luminosity_distance  
+symbol: d_L  
+notations: ["d_L", "dL", "luminosity distance"]  
+keywords: ["luminosity distance"]  
+signature: 1-ary  
+keyPatterns: ["d_L(z) = (1+z) χ(z)"]  
+keyEquations: ["d_L(z) = (1+z) χ(z)"]  
+notes: Luminosity distance.
+
+orderKey: 02304  
+id: emp.magnification  
+symbol: μ  
+notations: ["μ", "μ_lens", "magnification"]  
+keywords: ["magnification", "lensing magnification"]  
+signature: 1-ary  
+keyPatterns: ["μ_lens(z)"]  
+keyEquations: []  
+notes: Gravitational lensing magnification (photometric bias).
+
+orderKey: 02305  
+id: emp.megaparsec  
+symbol: Mpc  
+notations: ["Mpc", "megaparsec"]  
+keywords: ["megaparsec"]  
+signature: unit  
+keyPatterns: ["4500 Mpc"]  
+keyEquations: []  
+notes: Megaparsec (astronomical distance unit).
+
+orderKey: 02306  
+id: emp.hubble_unit  
+symbol: km s⁻¹ Mpc⁻¹  
+notations: ["km s⁻¹ Mpc⁻¹", "km/s/Mpc"]  
+keywords: ["Hubble unit"]  
+signature: unit  
+keyPatterns: ["73.17 km s⁻¹ Mpc⁻¹"]  
+keyEquations: []  
+notes: Standard unit of the Hubble parameter.
+
+orderKey: 02307  
+id: emp.stress_energy  
+symbol: T_{μν}  
+notations: ["T_{μν}", "T_mu_nu", "stress-energy tensor"]  
+keywords: ["stress-energy tensor", "energy-momentum tensor"]  
+signature: (0,2)-tensor  
+keyPatterns: ["T_{μν}^{vortex}", "T_{μν}"]  
+keyEquations: []  
+notes: Stress-energy (energy-momentum) tensor.
+
+orderKey: 02308  
+id: emp.sachs_expansion  
+symbol: θ  
+notations: ["θ", "expansion scalar"]  
+keywords: ["optical expansion", "Sachs expansion scalar"]  
+signature: scalar  
+keyPatterns: ["dθ/dλ"]  
+keyEquations: []  
+notes: Expansion scalar of a null congruence (Sachs equation).
+
+orderKey: 02309  
+id: emp.shear  
+symbol: σ_{μν}  
+notations: ["σ_{μν}", "shear"]  
+keywords: ["shear tensor", "optical shear"]  
+signature: tensor  
+keyPatterns: ["σ_{μν} σ^{μν}"]  
+keyEquations: []  
+notes: Shear tensor of a null congruence.
+
+orderKey: 02310  
+id: emp.anisotropic_stress  
+symbol: π_{μν}  
+notations: ["π_{μν}", "anisotropic stress"]  
+keywords: ["anisotropic stress", "viscous stress"]  
+signature: tensor  
+keyPatterns: ["π_{μν}"]  
+keyEquations: []  
+notes: Anisotropic stress tensor.
+
+orderKey: 02311  
+id: emp.four_velocity  
+symbol: u^μ  
+notations: ["u^μ", "u_mu", "four-velocity"]  
+keywords: ["four-velocity"]  
+signature: vector  
+keyPatterns: ["u^μ"]  
+keyEquations: ["u_μ u^μ = −1 (mostly + signature)"]  
+notes: Four-velocity of a fluid or observer.
+
+orderKey: 02312  
+id: emp.density_pressure  
+symbol: ρ, p  
+notations: ["ρ", "p", "density", "pressure"]  
+keywords: ["energy density", "pressure"]  
+signature: scalars  
+keyPatterns: ["ρ", "p"]  
+keyEquations: []  
+notes: Energy density and isotropic pressure.
+
+orderKey: 02313  
+id: emp.redshift  
+symbol: z  
+notations: ["z", "redshift"]  
+keywords: ["redshift", "cosmological redshift"]  
+signature: variable  
+keyPatterns: ["H(z)", "χ(z)", "1+z"]  
+keyEquations: []  
+notes: Cosmological redshift.
+
+orderKey: 02314  
+id: emp.epsilon_small  
+symbol: ε  
+notations: ["ε", "epsilon", "10^{-9}"]  
+keywords: ["small parameter", "step size"]  
+signature: constant  
+keyPatterns: ["ε = 10^{-9}", "nε"]  
+keyEquations: []  
+notes: Small positive parameter (here 10^{-9}).
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from Joshua Christopher Ryan’s Infinitesimal Numberline Precision Control Sequence Master Equations)
+
+orderKey: 02400  
+id: emp.sec  
+symbol: sec  
+notations: ["sec", "secant"]  
+keywords: ["secant"]  
+signature: 1-ary  
+keyPatterns: ["sec ψ", "1/cos ψ"]  
+keyEquations: ["sec θ = 1 / cos θ"]  
+notes: Secant function.
+
+orderKey: 02401  
+id: emp.scale_factor  
+symbol: a  
+notations: ["a", "scale factor"]  
+keywords: ["scale factor", "cosmic scale factor"]  
+signature: function of time / redshift  
+keyPatterns: ["1 + z = 1/a", "a = 0.7"]  
+keyEquations: ["1 + z = 1/a"]  
+notes: Cosmological scale factor.
+
+orderKey: 02402  
+id: emp.round  
+symbol: round  
+notations: ["round", "rounding"]  
+keywords: ["round", "rounding function"]  
+signature: operator  
+keyPatterns: ["round(x, decimals)"]  
+keyEquations: []  
+notes: Rounding to a specified number of decimal places.
+
+orderKey: 02403  
+id: emp.piecewise  
+symbol: cases  
+notations: ["cases", "piecewise", "{"]  
+keywords: ["piecewise definition", "cases"]  
+signature: definition structure  
+keyPatterns: ["z_map = { 1/y_n − 1  if y_n > 0;  0.0  if y_n ≤ 0 }"]  
+keyEquations: []  
+notes: Piecewise (case-based) definition of a function.
+
+orderKey: 02404  
+id: emp.delta_theta  
+symbol: Δθ  
+notations: ["Δθ", "ΔΘ", "angular difference"]  
+keywords: ["angular difference", "angular width"]  
+signature: quantity  
+keyPatterns: ["Δθ_k", "ΔΘ_total"]  
+keyEquations: []  
+notes: Finite angular difference or total angular footprint.
+
+orderKey: 02405  
+id: emp.tensor_ratio  
+symbol: r  
+notations: ["r", "r_equiv", "r_fid", "tensor-to-scalar ratio"]  
+keywords: ["tensor-to-scalar ratio", "primordial tensor amplitude"]  
+signature: parameter  
+keyPatterns: ["r_equiv", "r_fid = 0.01"]  
+keyEquations: []  
+notes: Tensor-to-scalar ratio (or equivalent scaled amplitude).
+
+orderKey: 02406  
+id: emp.lambda_scale  
+symbol: Λ_scale  
+notations: ["Λ_scale", "Lambda scale"]  
+keywords: ["scaling multiplier", "calibration scale"]  
+signature: multiplier  
+keyPatterns: ["Λ_scale = r_fid / r_equiv"]  
+keyEquations: []  
+notes: Global calibration / scaling multiplier.
+
+orderKey: 02407  
+id: emp.dilution  
+symbol: D_t  
+notations: ["D_t", "𝒟_t", "dilution factor"]  
+keywords: ["dilution factor", "temporal dilution"]  
+signature: factor  
+keyPatterns: ["𝒟_t = 1 / Δy_n"]  
+keyEquations: []  
+notes: Temporal flux dilution inversion factor.
+
+orderKey: 02408  
+id: emp.amplification  
+symbol: A_f  
+notations: ["A_f", "amplification gain"]  
+keywords: ["amplification", "gain profile"]  
+signature: factor  
+keyPatterns: ["A_f = 1 / (Δy_n · cos ψ)"]  
+keyEquations: []  
+notes: Inversion amplification gain (torque displacement modifier).
+
+orderKey: 02409  
+id: emp.phase_lock  
+symbol: θ_lock  
+notations: ["θ_lock", "phase lock"]  
+keywords: ["phase lock limit"]  
+signature: angle  
+keyPatterns: ["θ_lock = lim arg(z(t))"]  
+keyEquations: []  
+notes: Kinematic parallel-transport phase-lock angle.
+
+orderKey: 02410  
+id: emp.complementary  
+symbol: x_n  
+notations: ["x_n", "1 − y_n"]  
+keywords: ["complementary parameter"]  
+signature: sequence  
+keyPatterns: ["x_n = 1 − y_n"]  
+keyEquations: ["x_n = 1 − y_n"]  
+notes: Complementary configuration parameter.
+
+orderKey: 02411  
+id: emp.normalized_time  
+symbol: y_n / τ_n  
+notations: ["y_n", "τ_n", "t/T"]  
+keywords: ["normalized time", "cosmic time fraction"]  
+signature: sequence  
+keyPatterns: ["y_n = n · ε = t/T = τ_n"]  
+keyEquations: []  
+notes: Normalized cosmic time fraction / adiabatic timeline tracker.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the JCRCosmologicalClock code)
+
+orderKey: 02500  
+id: emp.modulo  
+symbol: mod  
+notations: ["mod", "%", "modulo"]  
+keywords: ["modulo", "remainder", "modular reduction"]  
+signature: 2-ary  
+keyPatterns: ["φ mod 2π", "(φ + 2πα) % 2π"]  
+keyEquations: []  
+notes: Modular reduction (commonly used to keep angles on the circle S¹).
+
+orderKey: 02501  
+id: emp.sqrt2  
+symbol: √2  
+notations: ["√2", "sqrt(2)"]  
+keywords: ["square root of two"]  
+signature: constant  
+keyPatterns: ["√2", "1/√2"]  
+keyEquations: ["(√2)² = 2"]  
+notes: Square root of two.
+
+orderKey: 02502  
+id: emp.inv_sqrt2  
+symbol: 1/√2  
+notations: ["1/√2", "0.7071", "INV_SQRT2"]  
+keywords: ["one over square root of two", "√2/2"]  
+signature: constant  
+keyPatterns: ["1/√2 ≈ 0.7071"]  
+keyEquations: ["1/√2 = √2 / 2"]  
+notes: Reciprocal of the square root of two (common normalization factor).
+
+orderKey: 02503  
+id: emp.irrational_rotation  
+symbol: T_α  
+notations: ["T_α", "irrational rotation"]  
+keywords: ["irrational rotation", "circle rotation"]  
+signature: map  
+keyPatterns: ["T_α(φ) = φ + 2π α  (mod 2π)"]  
+keyEquations: []  
+notes: Irrational rotation map on the circle.
+
+orderKey: 02504  
+id: emp.double_cover  
+symbol: 4π  
+notations: ["4π", "double cover"]  
+keywords: ["double cover", "4π"]  
+signature: constant  
+keyPatterns: ["4π · k · ε"]  
+keyEquations: ["4π = 2 · 2π"]  
+notes: Double full turn (appears in double-cover phase definitions).
+
+orderKey: 02505  
+id: emp.chi_micro  
+symbol: χ_micro  
+notations: ["χ_micro", "ε·N"]  
+keywords: ["microscopic comoving parameter"]  
+signature: function  
+keyPatterns: ["χ_micro = ε · N", "χ_micro(N_today) = 1"]  
+keyEquations: []  
+notes: Microscopic scale parameter defined as ε·N.
+
+orderKey: 02506  
+id: emp.phase_bias  
+symbol: φ_bias  
+notations: ["φ_bias", "phase bias"]  
+keywords: ["phase bias"]  
+signature: angle  
+keyPatterns: ["φ_bias = 2π · χ_micro"]  
+keyEquations: []  
+notes: Accumulated phase bias proportional to the microscopic parameter.
+
+orderKey: 02507  
+id: emp.delta_phi_torque  
+symbol: Δφ_torque  
+notations: ["Δφ_torque", "DELTA_PHI_TORQUE"]  
+keywords: ["torque phase increment"]  
+signature: angle  
+keyPatterns: ["Δφ_torque = 0.25·2π + ψ"]  
+keyEquations: []  
+notes: Fixed phase increment associated with geometric torque.
+
+orderKey: 02508  
+id: emp.screening_exp  
+symbol: exp(−χ / χ_scale)  
+notations: ["exp(−χ/SCREEN_MPC)", "screening"]  
+keywords: ["exponential screening"]  
+signature: function  
+keyPatterns: ["exp(−χ / 4500)"]  
+keyEquations: []  
+notes: Exponential screening / suppression factor with distance.
+
+orderKey: 02509  
+id: emp.redshift_damping  
+symbol: exp(−z / D)  
+notations: ["exp(−z/5.8)", "redshift damping"]  
+keywords: ["redshift damping"]  
+signature: function  
+keyPatterns: ["exp(−z / DAMP_SCALE)"]  
+keyEquations: []  
+notes: Exponential damping with redshift.
+
+orderKey: 02510  
+id: emp.complex_multiply_phase  
+symbol: z · e^{i Δφ}  
+notations: ["z · exp(i Δφ)", "complex phase advance"]  
+keywords: ["complex multiplication by phase"]  
+signature: map  
+keyPatterns: ["z_{n+1} = z_n · exp(i Δφ_n)"]  
+keyEquations: []  
+notes: Discrete step that advances the phase of a complex number while preserving modulus.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining numerical values / constants from the supplied cosmology code)
+
+orderKey: 02600  
+id: emp.s8_pivot  
+symbol: 0.3  
+notations: ["0.3", "Ω_m pivot"]  
+keywords: ["S8 pivot", "matter density pivot"]  
+signature: constant  
+keyPatterns: ["σ₈ √(Ω_m / 0.3)"]  
+keyEquations: []  
+notes: Conventional pivot value of Ω_m used in the S₈ definition.
+
+orderKey: 02601  
+id: emp.h_definition  
+symbol: 100  
+notations: ["100", "H0/100"]  
+keywords: ["h definition"]  
+signature: constant  
+keyPatterns: ["h = H0 / 100"]  
+keyEquations: []  
+notes: Factor that converts H₀ into the dimensionless h.
+
+orderKey: 02602  
+id: emp.as_prefactor  
+symbol: 10^{-10}  
+notations: ["1e-10", "10^{-10}"]  
+keywords: ["primordial amplitude prefactor"]  
+signature: constant  
+keyPatterns: ["A_s = 10^{-10} exp(log A)"]  
+keyEquations: []  
+notes: Standard prefactor converting the log-sampled amplitude into A_s.
+
+orderKey: 02603  
+id: emp.c_kms  
+symbol: 299792.458  
+notations: ["299792.458", "c in km/s"]  
+keywords: ["speed of light km/s"]  
+signature: constant  
+keyPatterns: ["c = 299792.458 km/s"]  
+keyEquations: []  
+notes: Speed of light in km/s (common in cosmological distance calculations).
+
+orderKey: 02604  
+id: emp.s8_norm  
+symbol: 0.8  
+notations: ["0.8"]  
+keywords: ["S8 normalization"]  
+signature: constant  
+keyPatterns: ["(S8 / 0.8)²"]  
+keyEquations: []  
+notes: Conventional normalization value for S₈ in power-spectrum scaling.
+
+orderKey: 02605  
+id: emp.k_pivot  
+symbol: 0.05  
+notations: ["0.05", "k pivot"]  
+keywords: ["wavenumber pivot"]  
+signature: constant  
+keyPatterns: ["k / 0.05"]  
+keyEquations: []  
+notes: Approximate pivot scale (h/Mpc) used in the illustrative P(k) shape.
+
+orderKey: 02606  
+id: emp.ia_c1  
+symbol: 0.0134  
+notations: ["0.0134", "C₁"]  
+keywords: ["intrinsic alignment C1"]  
+signature: constant  
+keyPatterns: ["C_1 = 0.0134"]  
+keyEquations: []  
+notes: Normalized baseline constant in the NLA intrinsic-alignment model.
+
+orderKey: 02607  
+id: emp.ia_z0  
+symbol: 1.1  
+notations: ["1.1", "z₀"]  
+keywords: ["IA pivot redshift"]  
+signature: constant  
+keyPatterns: ["z_0 = 1.1"]  
+keyEquations: []  
+notes: Pivot redshift used in the intrinsic-alignment redshift scaling.
+
+orderKey: 02608  
+id: emp.kernel_sigma0  
+symbol: 0.15  
+notations: ["0.15"]  
+keywords: ["base kernel width"]  
+signature: constant  
+keyPatterns: ["σ₀ = 0.15"]  
+keyEquations: []  
+notes: Default standard deviation for adaptive kernel width.
+
+orderKey: 02609  
+id: emp.kernel_gamma  
+symbol: 0.25  
+notations: ["0.25"]  
+keywords: ["kernel density modulator"]  
+signature: constant  
+keyPatterns: ["γ = 0.25"]  
+keyEquations: []  
+notes: Strength parameter of the density-dependent kernel sharpening.
+
+orderKey: 02610  
+id: emp.kernel_floor  
+symbol: 0.02  
+notations: ["0.02"]  
+keywords: ["minimum kernel width"]  
+signature: constant  
+keyPatterns: ["max(width, 0.02)"]  
+keyEquations: []  
+notes: Floor value imposed on the adaptive kernel width.
+
+orderKey: 02611  
+id: emp.damp_scale_z  
+symbol: 5.8  
+notations: ["5.8"]  
+keywords: ["redshift damping scale"]  
+signature: constant  
+keyPatterns: ["(1+z)/(1+5.8)"]  
+keyEquations: []  
+notes: Characteristic redshift scale appearing in epoch scaling (recurs across several modules).
+
+orderKey: 02612  
+id: emp.clip_small  
+symbol: 10^{-5}  
+notations: ["1e-5", "10^{-5}"]  
+keywords: ["numerical floor"]  
+signature: constant  
+keyPatterns: ["np.clip(..., 1e-5, None)"]  
+keyEquations: []  
+notes: Small positive floor used to avoid division by zero.
+
+orderKey: 02613  
+id: emp.clip_tiny  
+symbol: 10^{-8}  
+notations: ["1e-8", "10^{-8}"]  
+keywords: ["tiny numerical floor"]  
+signature: constant  
+keyPatterns: ["chi**2 + 1e-8"]  
+keyEquations: []  
+notes: Even smaller numerical stabilizer.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the spherical attention / thinnest-triangle visualization code)
+
+orderKey: 02700  
+id: emp.sphere_s2  
+symbol: S²  
+notations: ["S²", "S^2", "2-sphere"]  
+keywords: ["2-sphere", "unit sphere", "spherical surface"]  
+signature: manifold  
+keyPatterns: ["S²", "on S²"]  
+keyEquations: []  
+notes: The 2-dimensional sphere (surface of the ordinary ball).
+
+orderKey: 02701  
+id: emp.spherical_coords  
+symbol: (r, θ, φ)  
+notations: ["(r, θ, φ)", "spherical coordinates"]  
+keywords: ["spherical coordinates"]  
+signature: coordinate system  
+keyPatterns: ["X = R sin θ cos φ", "Y = R sin θ sin φ", "Z = R cos θ"]  
+keyEquations: []  
+notes: Standard spherical coordinate system on ℝ³ / S².
+
+orderKey: 02702  
+id: emp.azimuthal  
+symbol: φ  
+notations: ["φ", "azimuthal angle"]  
+keywords: ["azimuthal angle", "longitude"]  
+signature: angle  
+keyPatterns: ["φ ∈ [0, 2π]"]  
+keyEquations: []  
+notes: Azimuthal angle in spherical coordinates (reinforcement of Greek phi in this geometric role).
+
+orderKey: 02703  
+id: emp.polar_angle  
+symbol: θ  
+notations: ["θ", "polar angle", "colatitude"]  
+keywords: ["polar angle", "colatitude", "inclination"]  
+signature: angle  
+keyPatterns: ["θ ∈ [0, π]"]  
+keyEquations: []  
+notes: Polar angle in spherical coordinates (reinforcement of Greek theta).
+
+orderKey: 02704  
+id: emp.unit_sphere_radius  
+symbol: R = 1  
+notations: ["R = 1", "unit sphere"]  
+keywords: ["unit sphere radius"]  
+signature: constant  
+keyPatterns: ["R = 1.0"]  
+keyEquations: []  
+notes: Radius of the unit sphere.
+
+orderKey: 02705  
+id: emp.thinnest_triangle  
+symbol: Ψ-triangle  
+notations: ["thinnest triangle", "Ψ buffer"]  
+keywords: ["thinnest triangle", "angular sector"]  
+signature: geometric object  
+keyPatterns: ["Ψ = θ − φ"]  
+keyEquations: []  
+notes: Angular sector (buffer) on the sphere lying between the rays at angles φ and θ.
+
+orderKey: 02706  
+id: emp.attention_field  
+symbol: attn  
+notations: ["attn", "attention field"]  
+keywords: ["attention field", "attention intensity"]  
+signature: scalar field on S²  
+keyPatterns: ["attn(θ, φ)"]  
+keyEquations: []  
+notes: Synthetic scalar attention intensity defined on the sphere.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols extracted from https://github.com/TheAstrographer/Cosmological-Theses)
+
+orderKey: 02800  
+id: emp.kernel_bridge  
+symbol: ψ  
+notations: ["ψ", "Kernel Bridge", "angular separator"]  
+keywords: ["kernel bridge", "angular separator", "TanArcanTau separator"]  
+signature: angle  
+keyPatterns: ["ψ = θ − φ"]  
+keyEquations: ["ψ = arctan(2π) − arctan(π)"]  
+notes: Angular separator of the TanArcanTau / Arcan(τ) family, functioning as the Kernel Bridge Division.
+
+orderKey: 02801  
+id: emp.residual_seed  
+symbol: δ  
+notations: ["δ", "residual seed"]  
+keywords: ["residual seed", "generative residual"]  
+signature: quantity  
+keyPatterns: ["residual seed δ"]  
+keyEquations: []  
+notes: Residual seed produced by consecutive multiples of the angular separator ψ; organises radial symmetry and generative winding.
+
+orderKey: 02802  
+id: emp.residual_intensity  
+symbol: ρ  
+notations: ["ρ", "residual intensity"]  
+keywords: ["residual intensity", "bulge intensity"]  
+signature: scalar  
+keyPatterns: ["residual intensity ρ"]  
+keyEquations: []  
+notes: Intensity associated with the residual bulge of the thinnest equidistributal transcendental triangle.
+
+orderKey: 02803  
+id: emp.suppression_filter  
+symbol: S(z, χ)  
+notations: ["S(z, χ)", "𝒮(z, χ)", "suppression filter"]  
+keywords: ["unified suppression filter"]  
+signature: function  
+keyPatterns: ["𝒮(z, χ) → 0 for z > 10"]  
+keyEquations: []  
+notes: Unified suppression filter that forces the torque contribution to vanish at high redshift.
+
+orderKey: 02804  
+id: emp.sound_horizon  
+symbol: r_s  
+notations: ["r_s", "sound horizon"]  
+keywords: ["sound horizon", "comoving sound horizon"]  
+signature: distance  
+keyPatterns: ["r_s ≈ 147.09 Mpc"]  
+keyEquations: []  
+notes: Comoving sound horizon at radiation-matter equality (early-universe anchor).
+
+orderKey: 02805  
+id: emp.delta_H_torque  
+symbol: ΔH_torque  
+notations: ["ΔH_torque", "δH", "torque increment"]  
+keywords: ["torque amplitude", "Hubble torque"]  
+signature: quantity  
+keyPatterns: ["ΔH_torque ≈ +3.170 km s⁻¹ Mpc⁻¹"]  
+keyEquations: []  
+notes: Lattice-resident geometric torque increment that elevates the local Hubble parameter.
+
+orderKey: 02806  
+id: emp.H_wind  
+symbol: H_wind  
+notations: ["H_wind", "Bosonic Backbone"]  
+keywords: ["baseline Hubble", "wind Hubble"]  
+signature: constant  
+keyPatterns: ["H_wind = 70.0 km s⁻¹ Mpc⁻¹"]  
+keyEquations: []  
+notes: Baseline (early-universe protected) expansion rate of the numerical layer.
+
+orderKey: 02807  
+id: emp.monodromy  
+symbol: e^{-iπ}  
+notations: ["e^{-iπ}", "half-twist monodromy"]  
+keywords: ["fermionic half-twist", "monodromy", "Topological Light Eraser"]  
+signature: phase factor  
+keyPatterns: ["e^{-iπ} = −1"]  
+keyEquations: ["e^{-iπ} = −1"]  
+notes: Fermionic half-twist monodromy operator (phase-modulating topological operator).
+
+orderKey: 02808  
+id: emp.bosonic_embedding  
+symbol: z = y + i sin(2π y)  
+notations: ["bosonic embedding"]  
+keywords: ["bosonic vacuum embedding"]  
+signature: complex map  
+keyPatterns: ["z = y_n + i sin(2π y_n)"]  
+keyEquations: []  
+notes: Bosonic complex embedding of the discrete lattice coordinate.
+
+orderKey: 02809  
+id: emp.fermionic_embedding  
+symbol: z = y − i π y  
+notations: ["fermionic embedding"]  
+keywords: ["fermionic vacuum embedding"]  
+signature: complex map  
+keyPatterns: ["z = y_n − i π y_n"]  
+keyEquations: []  
+notes: Fermionic complex embedding of the discrete lattice coordinate.
+
+orderKey: 02810  
+id: emp.efold  
+symbol: e-fold  
+notations: ["e-fold", "E-fold"]  
+keywords: ["e-fold", "numerical e-fold"]  
+signature: quantity  
+keyPatterns: ["calculable numerical E-fold"]  
+keyEquations: []  
+notes: E-fold measure arising from cosmological clock folding of multiples of the angular separator.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from the JCR Integrated Cosmological Clock & Cyclic Multipole Subset Framework equations)
+
+orderKey: 02900  
+id: emp.scaled_time  
+symbol: u  
+notations: ["u", "N / N_today"]  
+keywords: ["scaled cosmic time", "normalized time"]  
+signature: variable  
+keyPatterns: ["u = N / 10^9", "u ∈ [0,1]"]  
+keyEquations: ["u = N / N_today"]  
+notes: Scaled cosmic time fraction running from 0 to 1.
+
+orderKey: 02901  
+id: emp.multipole_subset  
+symbol: S_ℓ  
+notations: ["S_ℓ", "multipole subset"]  
+keywords: ["multipole subset", "spherical harmonic subspace"]  
+signature: set  
+keyPatterns: ["S_ℓ = {(ℓ, m) | m = −ℓ … +ℓ}"]  
+keyEquations: ["dim(S_ℓ) = 2ℓ + 1"]  
+notes: Set of magnetic quantum numbers for a fixed multipole ℓ.
+
+orderKey: 02902  
+id: emp.multipole_dim  
+symbol: 2ℓ + 1  
+notations: ["2ℓ + 1", "dim(S_ℓ)"]  
+keywords: ["multipole dimension", "degeneracy"]  
+signature: integer  
+keyPatterns: ["dim(S_ℓ) = 2ℓ + 1"]  
+keyEquations: ["dim(S_ℓ) = 2ℓ + 1"]  
+notes: Dimension of the multipole subspace S_ℓ.
+
+orderKey: 02903  
+id: emp.visibility_dim  
+symbol: 25  
+notations: ["25", "total visibility dimension"]  
+keywords: ["visibility space dimension"]  
+signature: integer  
+keyPatterns: ["∑_{ℓ=0}^4 (2ℓ + 1) = 25"]  
+keyEquations: ["1 + 3 + 5 + 7 + 9 = 25"]  
+notes: Total dimension of the visibility space in the dark-energy era (ℓ = 0 to 4).
+
+orderKey: 02904  
+id: emp.spherical_harmonic  
+symbol: Y_{ℓm}  
+notations: ["Y_{ℓm}", "Y_lm", "spherical harmonic"]  
+keywords: ["spherical harmonic", "complex spherical harmonic"]  
+signature: function on S²  
+keyPatterns: ["Y_{ℓm}(θ, φ)"]  
+keyEquations: []  
+notes: Complex spherical harmonic of degree ℓ and order m.
+
+orderKey: 02905  
+id: emp.real_spherical_harmonic  
+symbol: Re Y_{ℓm}  
+notations: ["Re Y_{ℓm}", "real spherical harmonic"]  
+keywords: ["real spherical harmonic", "standing-wave combination"]  
+signature: real function on S²  
+keyPatterns: ["Re Y_{ℓm}(θ, φ) = 0"]  
+keyEquations: []  
+notes: Real part (or standard real combination) of spherical harmonics used for nodal structure and visualisation.
+
+orderKey: 02906  
+id: emp.nodal_line  
+symbol: nodal line  
+notations: ["nodal line", "node"]  
+keywords: ["nodal line", "zero set"]  
+signature: geometric locus  
+keyPatterns: ["Re Y_{ℓm}(θ, φ) = 0"]  
+keyEquations: []  
+notes: Locus on the sphere where a real spherical harmonic vanishes.
+
+orderKey: 02907  
+id: emp.winding_weight  
+symbol: w_winding  
+notations: ["w_winding", "3.25"]  
+keywords: ["winding weight", "phase-lock weight"]  
+signature: constant  
+keyPatterns: ["φ(u) = 2π u w_winding", "w_winding = 3.25"]  
+keyEquations: []  
+notes: Winding weight that sets the phase-lock resonance factor.
+
+orderKey: 02908  
+id: emp.phase_lock_factor  
+symbol: sin(2π u · 3.25)  
+notations: ["phase-lock factor"]  
+keywords: ["phase-lock factor", "resonance factor"]  
+signature: function  
+keyPatterns: ["sin(2π u · 3.25)"]  
+keyEquations: ["at u = 1: sin(2π · 3.25) = +1"]  
+notes: Phase-lock resonance factor that reaches +1 at the present-day boundary.
+
+orderKey: 02909  
+id: emp.sh_geom_base  
+symbol: sh_geom_base  
+notations: ["sh_geom_base", "3.170"]  
+keywords: ["geometric torque base"]  
+signature: constant  
+keyPatterns: ["sh_geom_base = 3.170"]  
+keyEquations: []  
+notes: Base geometric torque amplitude (km s⁻¹ Mpc⁻¹).
+
+orderKey: 02910  
+id: emp.high_symmetry_vertex  
+symbol: high-symmetry vertex  
+notations: ["high-symmetry vertex", "projection node"]  
+keywords: ["high-symmetry vertex", "stable projection node"]  
+signature: point on S²  
+keyPatterns: ["intersection of nodal lines"]  
+keyEquations: []  
+notes: Points on the unit sphere at which multiple nodal lines of a given mode intersect; preferred stable projection nodes of the visibility space.
+
+Empirical Mathematical Symbol Library  
+Continuing ordered output  
+(Remaining symbols from https://github.com/TheAstrographer/Proper-LLM-Diction-Output)
+
+orderKey: 03000  
+id: emp.style_vector  
+symbol: V(n)  
+notations: ["V(n)", "style vector"]  
+keywords: ["style vector", "diction vector", "functional vector"]  
+signature: 6-tuple / state  
+keyPatterns: ["V(n) = (C(n), D(n), R(n), M(n), Δ(n), ρ(n))"]  
+keyEquations: []  
+notes: Actively varying stylistic state vector used for diction control.
+
+orderKey: 03001  
+id: emp.cadence  
+symbol: C  
+notations: ["C", "cadence"]  
+keywords: ["cadence", "sinuous", "staccato"]  
+signature: categorical  
+keyPatterns: ["C ∈ {sinuous, staccato}"]  
+keyEquations: []  
+notes: Cadence component of the style vector (rhythmic mode).
+
+orderKey: 03002  
+id: emp.density  
+symbol: D  
+notations: ["D", "diction density"]  
+keywords: ["density", "diction density"]  
+signature: real  
+keyPatterns: ["D(n)", "D₀ + A_d (−1)^k σ"]  
+keyEquations: []  
+notes: Diction density component of the style vector.
+
+orderKey: 03003  
+id: emp.metaphor_load  
+symbol: M  
+notations: ["M", "metaphor load"]  
+keywords: ["metaphor load", "metaphor count"]  
+signature: integer  
+keyPatterns: ["M ∈ {0,1,2,3}"]  
+keyEquations: []  
+notes: Metaphor-load component of the style vector.
+
+orderKey: 03004  
+id: emp.deviation  
+symbol: Δ  
+notations: ["Δ", "deviation"]  
+keywords: ["deviation", "register deviation"]  
+signature: real  
+keyPatterns: ["Δ(n)"]  
+keyEquations: []  
+notes: Deviation / perturbation component of the style vector.
+
+orderKey: 03005  
+id: emp.rho_style  
+symbol: ρ  
+notations: ["ρ", "rho", "referential density"]  
+keywords: ["referential weave", "style intensity", "ρ-mode"]  
+signature: real  
+keyPatterns: ["ρ(n)", "max ρ ≈ 7.09"]  
+keyEquations: []  
+notes: Referential / intensity component of the style vector (distinct from residual intensity in cosmology).
+
+orderKey: 03006  
+id: emp.k_norm  
+symbol: k_norm  
+notations: ["k_norm", "kernel normalisation"]  
+keywords: ["kernel normalisation factor"]  
+signature: constant  
+keyPatterns: ["k_norm = 1 / K", "K = cos(ψ)·Re(τ) / sin(Re(τ))"]  
+keyEquations: []  
+notes: Normalisation factor derived from the Kernel Division Bridge.
+
+orderKey: 03007  
+id: emp.signature_map  
+symbol: σ  
+notations: ["σ", "signature map"]  
+keywords: ["global signature map", "signature"]  
+signature: mapping  
+keyPatterns: ["σ : value ↦ (cell_id, representative)"]  
+keyEquations: []  
+notes: Global signature map that assigns every component a cell identifier and canonical representative (used for invertibility).
+
+orderKey: 03008  
+id: emp.negative_space  
+symbol: negative space  
+notations: ["negative space", "void", "starve"]  
+keywords: ["negative space", "starve threshold"]  
+signature: predicate  
+keyPatterns: ["D < θ_starve"]  
+keyEquations: []  
+notes: Condition under which the density falls below the starve threshold, triggering a “void” / negative-space state.
+
+orderKey: 03009  
+id: emp.vmm  
+symbol: VMM  
+notations: ["VMM", "vector-matrix multiply"]  
+keywords: ["vector-matrix multiplication", "dot product"]  
+signature: operation  
+keyPatterns: ["I = Σ V_i G_i"]  
+keyEquations: []  
+notes: Vector-matrix multiplication used in the crossbar emulator layer.
+
+orderKey: 03010  
+id: emp.regime_normalizer  
+symbol: regime normalizer  
+notations: ["low / medium / high normalizer"]  
+keywords: ["regime normalizer"]  
+signature: constant set  
+keyPatterns: ["0.47 (low), 3.32 (medium), 15.60 (high)"]  
+keyEquations: []  
+notes: Current-boundary normalizers for the three operating regimes of the crossbar emulator.
