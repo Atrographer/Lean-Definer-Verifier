@@ -4,7 +4,7 @@ Mathematics lives in two registers at once. In the informal register a symbol is
 
 Lean-Definer-Verifier is offered as a deliberate architectural response to this collision. Its central claim is that the two registers should not be collapsed into one another. Instead they should be kept distinct and allowed to interact only through a controlled interface of synonym-mediated pattern matching and equation-level cross-verification. The system therefore comprises four cooperating layers whose division of labour is both practical and principled.
 
-The first layer is the Empirical Mathematical Symbol Library \(\mathcal{E}\). It is a totally ordered collection of declarative records: e = (id,  orderKey,  symbol,  Notations,  Keywords,  Signature,  Patterns,  Equations,  Notes)
+The first layer is the Empirical Mathematical Symbol Library E. It is a totally ordered collection of declarative records: e = (id,  orderKey,  symbol,  Notations,  Keywords,  Signature,  Patterns,  Equations,  Notes)
 
 The orderKey induces a stable linear order that runs numerically and alphabetically through infinity, guaranteeing that the library can be extended indefinitely without disturbing earlier entries. Custom definitions are cross-verified and translated against this library through synonym pattern matching. The library itself does not claim formal existence for any of its entries; it simply records, with as much fidelity as possible, the conventional notations, keywords, characterising equations, and provenance notes that practising mathematicians associate with each symbol.
 
